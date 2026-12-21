@@ -1,0 +1,21 @@
+{
+  "name": "genshin-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test scripts/smoke.test.js",
+    "db:init": "node scripts/import.js --init",
+    "db:seed": "node scripts/import.js --seed",
+    "db:populate": "node scripts/import.js --catalog",
+    "db:prepare-catalog": "node scripts/prepare-catalog.js",
+    "db:prepare-details": "node scripts/prepare-details.js",
+    "images:import": "node scripts/import-images.js",
+    "db:import": "node scripts/import.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

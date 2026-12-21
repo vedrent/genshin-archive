@@ -1,0 +1,59 @@
+.hero-art {
+  display: grid;
+  position: relative;
+  place-items: center;
+  align-self: stretch;
+  min-width: 0;
+  background:
+    radial-gradient(ellipse at center, #88835638, transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 34px, #bdbc8410 34px 35px),
+    repeating-linear-gradient(0deg, transparent 0 34px, #bdbc8410 34px 35px);
+  mask-image: linear-gradient(to right, transparent, black 16%);
+}
+
+.dial {
+  display: grid;
+  position: relative;
+  place-items: center;
+  width: min(74%, 340px);
+  aspect-ratio: 1;
+  background:
+    linear-gradient(90deg, transparent calc(50% - .5px), #c1ae7060 50%, transparent calc(50% + .5px)),
+    linear-gradient(0deg, transparent calc(50% - .5px), #c1ae7060 50%, transparent calc(50% + .5px));
+}
+
+.dial::before, .dial::after, .dial-ring {
+  position: absolute;
+  inset: 5%;
+  border-radius: 50%;
+  border: 1px solid #d5bd7990;
+  content: "";
+}
+
+.dial::after {
+  inset: 16%;
+  border-style: dashed;
+  border-color: #d5bd7980;
+}
+
+.dial-ring {
+  inset: 23%;
+  border-radius: 0;
+  transform: rotate(45deg);
+  border-color: #d5bd7950;
+}
+
+.dial-star {
+  width: 61%;
+  aspect-ratio: 1;
+  clip-path: polygon(50% 0, 60% 39%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 39%);
+  background:
+    conic-gradient(from 45deg, #9f8150 0 45deg, #ecd59b 45deg 90deg, #9f8150 90deg 135deg,
+    #ecd59b 135deg 180deg, #9f8150 180deg 225deg, #ecd59b 225deg 270deg,
+    #9f8150 270deg 315deg, #ecd59b 315deg);
+}
+
+@media (max-width: 767px) {
+  .hero-art { min-height: 190px; mask-image: linear-gradient(transparent, black 32%); }
+  .dial { width: 170px; }
+}

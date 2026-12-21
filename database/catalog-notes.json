@@ -1,0 +1,67 @@
+[
+  {
+    "category": "books",
+    "slug": "legend-of-the-shattered-halberd",
+    "title": "Легенда о разбитой алебарде",
+    "summary": "Роман Ли Юэ о поисках легендарного оружия.",
+    "facts": {
+      "volume": "I–VI",
+      "region": "Ли Юэ"
+    },
+    "content": "Герой романа отправляется на поиски алебарды Короля богов. Часть томов продаётся в книжной лавке в гавани Ли Юэ. Третий связан с рассказчиком Лю Су, а шестой можно прочитать в задании легенд Син Цю.",
+    "sourceName": "Castlepeak · путеводитель по книгам",
+    "sourceUrl": "https://castlepeak.ru/guides/genshin-impact/legend-of-the-shattered-halberd-1735/"
+  },
+  {
+    "category": "books",
+    "slug": "moonlit-bamboo-forest",
+    "title": "Лунный бамбуковый лес",
+    "summary": "Четырёхтомная история о встрече в бамбуковой роще.",
+    "facts": {
+      "volume": "I–IV",
+      "region": "Ли Юэ"
+    },
+    "content": "Мальчик теряет дорогу в бамбуковом лесу и знакомится там с загадочной девушкой. Их встреча становится основой истории, рассказанной в четырёх томах.",
+    "sourceName": "Iceforge · путеводитель по книгам",
+    "sourceUrl": "https://iceforge.ru/guides/genshin-impact-gajd-po-knigam/"
+  },
+  {
+    "category": "story",
+    "slug": "outlander-who-caught-the-wind",
+    "title": "Чужеземец, поймавший ветер",
+    "summary": "Первая глава пролога и знакомство с Мондштадтом.",
+    "facts": {
+      "region": "Мондштадт",
+      "kind": "Задание Архонтов"
+    },
+    "content": "Получив Анемо силу у статуи Архонта, Путешественник знакомится с Эмбер и прибывает в Мондштадт. После нападения дракона герои отправляются в храмы, чтобы ослабить Ужаса Бури.",
+    "sourceName": "Protogamer · прохождения заданий",
+    "sourceUrl": "https://protogamer.ru/guides/118-chuzhezemec-pojmavshij-veter-genshin-impact"
+  },
+  {
+    "category": "story",
+    "slug": "for-a-tomorrow-without-tears",
+    "title": "Горькие слёзы",
+    "summary": "Вторая глава пролога и поиски способа спасти Двалина.",
+    "facts": {
+      "region": "Мондштадт",
+      "kind": "Задание Архонтов"
+    },
+    "content": "Путешественник узнаёт, что способен очищать слёзы Двалина. Венти надеется успокоить дракона музыкой, поэтому герои пытаются заполучить Небесную лиру и восстановить её силу.",
+    "sourceName": "Protogamer · прохождения заданий",
+    "sourceUrl": "https://protogamer.ru/guides/119-gorkie-slezy-v-genshin-impact"
+  },
+  {
+    "category": "story",
+    "slug": "a-new-star-approaches",
+    "title": "Приближение новой звезды",
+    "summary": "Третья глава первого тома и развязка истории Ли Юэ.",
+    "facts": {
+      "region": "Ли Юэ",
+      "kind": "Задание Архонтов"
+    },
+    "content": "Разыскивая ответы о судьбе Властелина Камня, Путешественник посещает Нефритовый дворец и сталкивается с Чайльдом в Золотой палате. Когда Ли Юэ угрожает Осиал, защитники города объединяются, чтобы отразить нападение.",
+    "sourceName": "Wotpack · прохождения заданий",
+    "sourceUrl": "https://wotpack.ru/priblizhenie-novoj-zvezdy-v-genshin-impact-prohozhdenie-zadanija-arhontov/"
+  }
+]

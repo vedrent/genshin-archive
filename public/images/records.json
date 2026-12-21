@@ -1,0 +1,2437 @@
+{
+  "base": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/",
+  "images": {
+    "artifacts/gi-10001": {
+      "file": "images/records/artifacts/gi-10001.png",
+      "source": "assets/images/artifacts/resolution-of-sojourner/flower-of-life"
+    },
+    "artifacts/gi-10002": {
+      "file": "images/records/artifacts/gi-10002.png",
+      "source": "assets/images/artifacts/brave-heart/flower-of-life"
+    },
+    "artifacts/gi-10003": {
+      "file": "images/records/artifacts/gi-10003.png",
+      "source": "assets/images/artifacts/defender-s-will/flower-of-life"
+    },
+    "artifacts/gi-10004": {
+      "file": "images/records/artifacts/gi-10004.png",
+      "source": "assets/images/artifacts/tiny-miracle/flower-of-life"
+    },
+    "artifacts/gi-10005": {
+      "file": "images/records/artifacts/gi-10005.png",
+      "source": "assets/images/artifacts/berserker/flower-of-life"
+    },
+    "artifacts/gi-10006": {
+      "file": "images/records/artifacts/gi-10006.png",
+      "source": "assets/images/artifacts/martial-artist/flower-of-life"
+    },
+    "artifacts/gi-10007": {
+      "file": "images/records/artifacts/gi-10007.png",
+      "source": "assets/images/artifacts/instructor/flower-of-life"
+    },
+    "artifacts/gi-10008": {
+      "file": "images/records/artifacts/gi-10008.png",
+      "source": "assets/images/artifacts/gambler/flower-of-life"
+    },
+    "artifacts/gi-10009": {
+      "file": "images/records/artifacts/gi-10009.png",
+      "source": "assets/images/artifacts/the-exile/flower-of-life"
+    },
+    "artifacts/gi-10010": {
+      "file": "images/records/artifacts/gi-10010.png",
+      "source": "assets/images/artifacts/adventurer/flower-of-life"
+    },
+    "artifacts/gi-10011": {
+      "file": "images/records/artifacts/gi-10011.png",
+      "source": "assets/images/artifacts/lucky-dog/flower-of-life"
+    },
+    "artifacts/gi-10012": {
+      "file": "images/records/artifacts/gi-10012.png",
+      "source": "assets/images/artifacts/scholar/flower-of-life"
+    },
+    "artifacts/gi-10013": {
+      "file": "images/records/artifacts/gi-10013.png",
+      "source": "assets/images/artifacts/traveling-doctor/flower-of-life"
+    },
+    "artifacts/gi-14001": {
+      "file": "images/records/artifacts/gi-14001.png",
+      "source": "assets/images/artifacts/blizzard-strayer/flower-of-life"
+    },
+    "artifacts/gi-14002": {
+      "file": "images/records/artifacts/gi-14002.png",
+      "source": "assets/images/artifacts/thundersoother/flower-of-life"
+    },
+    "artifacts/gi-14003": {
+      "file": "images/records/artifacts/gi-14003.png",
+      "source": "assets/images/artifacts/lavawalker/flower-of-life"
+    },
+    "artifacts/gi-14004": {
+      "file": "images/records/artifacts/gi-14004.png",
+      "source": "assets/images/artifacts/maiden-beloved/flower-of-life"
+    },
+    "artifacts/gi-15003": {
+      "file": "images/records/artifacts/gi-15003.png",
+      "source": "assets/images/artifacts/wanderer-s-troupe/flower-of-life"
+    },
+    "artifacts/gi-15005": {
+      "file": "images/records/artifacts/gi-15005.png",
+      "source": "assets/images/artifacts/thundering-fury/flower-of-life"
+    },
+    "artifacts/gi-15006": {
+      "file": "images/records/artifacts/gi-15006.png",
+      "source": "assets/images/artifacts/crimson-witch-of-flames/flower-of-life"
+    },
+    "artifacts/gi-15008": {
+      "file": "images/records/artifacts/gi-15008.png",
+      "source": "assets/images/artifacts/bloodstained-chivalry/flower-of-life"
+    },
+    "artifacts/gi-15009": {
+      "file": "images/records/artifacts/gi-15009.png",
+      "source": "assets/images/artifacts/prayers-for-illumination/circlet-of-logos"
+    },
+    "artifacts/gi-15010": {
+      "file": "images/records/artifacts/gi-15010.png",
+      "source": "assets/images/artifacts/prayers-for-destiny/circlet-of-logos"
+    },
+    "artifacts/gi-15011": {
+      "file": "images/records/artifacts/gi-15011.webp",
+      "source": "assets/images/artifacts/prayers-for-wisdom/circlet-of-logos"
+    },
+    "artifacts/gi-15013": {
+      "file": "images/records/artifacts/gi-15013.png",
+      "source": "assets/images/artifacts/prayers-to-springtime/circlet-of-logos"
+    },
+    "artifacts/gi-15014": {
+      "file": "images/records/artifacts/gi-15014.png",
+      "source": "assets/images/artifacts/archaic-petra/flower-of-life"
+    },
+    "artifacts/gi-15015": {
+      "file": "images/records/artifacts/gi-15015.png",
+      "source": "assets/images/artifacts/retracing-bolide/flower-of-life"
+    },
+    "artifacts/gi-15016": {
+      "file": "images/records/artifacts/gi-15016.png",
+      "source": "assets/images/artifacts/heart-of-depth/flower-of-life"
+    },
+    "artifacts/gi-15017": {
+      "file": "images/records/artifacts/gi-15017.webp",
+      "source": "assets/images/artifacts/tenacity-of-the-millelith/flower-of-life"
+    },
+    "artifacts/gi-15018": {
+      "file": "images/records/artifacts/gi-15018.webp",
+      "source": "assets/images/artifacts/pale-flame/flower-of-life"
+    },
+    "artifacts/gi-15019": {
+      "file": "images/records/artifacts/gi-15019.png",
+      "source": "assets/images/artifacts/shimenawa-s-reminiscence/flower-of-life"
+    },
+    "artifacts/gi-15020": {
+      "file": "images/records/artifacts/gi-15020.png",
+      "source": "assets/images/artifacts/emblem-of-severed-fate/flower-of-life"
+    },
+    "artifacts/gi-15021": {
+      "file": "images/records/artifacts/gi-15021.png",
+      "source": "assets/images/artifacts/husk-of-opulent-dreams/flower-of-life"
+    },
+    "artifacts/gi-15022": {
+      "file": "images/records/artifacts/gi-15022.png",
+      "source": "assets/images/artifacts/ocean-hued-clam/flower-of-life"
+    },
+    "artifacts/gi-15023": {
+      "file": "images/records/artifacts/gi-15023.webp",
+      "source": "assets/images/artifacts/vermillion-hereafter/flower-of-life"
+    },
+    "artifacts/gi-15024": {
+      "file": "images/records/artifacts/gi-15024.webp",
+      "source": "assets/images/artifacts/echoes-of-an-offering/flower-of-life"
+    },
+    "artifacts/gi-15025": {
+      "file": "images/records/artifacts/gi-15025.webp",
+      "source": "assets/images/artifacts/deepwood-memories/flower-of-life"
+    },
+    "artifacts/gi-15026": {
+      "file": "images/records/artifacts/gi-15026.webp",
+      "source": "assets/images/artifacts/gilded-dreams/flower-of-life"
+    },
+    "artifacts/gi-15027": {
+      "file": "images/records/artifacts/gi-15027.webp",
+      "source": "assets/images/artifacts/desert-pavilion-chronicle/flower-of-life"
+    },
+    "artifacts/gi-15028": {
+      "file": "images/records/artifacts/gi-15028.webp",
+      "source": "assets/images/artifacts/flower-of-paradise-lost/flower-of-life"
+    },
+    "artifacts/gi-15029": {
+      "file": "images/records/artifacts/gi-15029.webp",
+      "source": "assets/images/artifacts/nymph-s-dream/flower-of-life"
+    },
+    "artifacts/gi-15030": {
+      "file": "images/records/artifacts/gi-15030.webp",
+      "source": "assets/images/artifacts/vourukasha-s-glow/flower-of-life"
+    },
+    "artifacts/gi-15031": {
+      "file": "images/records/artifacts/gi-15031.webp",
+      "source": "assets/images/artifacts/marechaussee-hunter/flower-of-life"
+    },
+    "artifacts/gi-15032": {
+      "file": "images/records/artifacts/gi-15032.webp",
+      "source": "assets/images/artifacts/golden-troupe/flower-of-life"
+    },
+    "artifacts/gi-15033": {
+      "file": "images/records/artifacts/gi-15033.webp",
+      "source": "assets/images/artifacts/song-of-days-past/flower-of-life"
+    },
+    "artifacts/gi-15034": {
+      "file": "images/records/artifacts/gi-15034.webp",
+      "source": "assets/images/artifacts/nighttime-whispers-in-the-echoing-woods/flower-of-life"
+    },
+    "artifacts/gi-15035": {
+      "file": "images/records/artifacts/gi-15035.webp",
+      "source": "assets/images/artifacts/fragment-of-harmonic-whimsy/flower-of-life"
+    },
+    "artifacts/gi-15036": {
+      "file": "images/records/artifacts/gi-15036.webp",
+      "source": "assets/images/artifacts/unfinished-reverie/flower-of-life"
+    },
+    "artifacts/gladiators-finale": {
+      "file": "images/records/artifacts/gladiators-finale.png",
+      "source": "assets/images/artifacts/gladiator-s-finale/flower-of-life"
+    },
+    "artifacts/noblesse-oblige": {
+      "file": "images/records/artifacts/noblesse-oblige.png",
+      "source": "assets/images/artifacts/noblesse-oblige/flower-of-life"
+    },
+    "artifacts/viridescent-venerer": {
+      "file": "images/records/artifacts/viridescent-venerer.png",
+      "source": "assets/images/artifacts/viridescent-venerer/flower-of-life"
+    },
+    "characters/amber": {
+      "file": "images/records/characters/amber.png",
+      "source": "assets/images/characters/amber/icon-big"
+    },
+    "characters/gi-10000002": {
+      "file": "images/records/characters/gi-10000002.webp",
+      "source": "assets/images/characters/ayaka/icon-big"
+    },
+    "characters/gi-10000003": {
+      "file": "images/records/characters/gi-10000003.webp",
+      "source": "assets/images/characters/jean/icon-big"
+    },
+    "characters/gi-10000006": {
+      "file": "images/records/characters/gi-10000006.png",
+      "source": "assets/images/characters/lisa/icon-big"
+    },
+    "characters/gi-10000014": {
+      "file": "images/records/characters/gi-10000014.webp",
+      "source": "assets/images/characters/barbara/icon-big"
+    },
+    "characters/gi-10000016": {
+      "file": "images/records/characters/gi-10000016.png",
+      "source": "assets/images/characters/diluc/icon-big"
+    },
+    "characters/gi-10000020": {
+      "file": "images/records/characters/gi-10000020.webp",
+      "source": "assets/images/characters/razor/icon-big"
+    },
+    "characters/gi-10000023": {
+      "file": "images/records/characters/gi-10000023.webp",
+      "source": "assets/images/characters/xiangling/icon-big"
+    },
+    "characters/gi-10000024": {
+      "file": "images/records/characters/gi-10000024.webp",
+      "source": "assets/images/characters/beidou/icon-big"
+    },
+    "characters/gi-10000026": {
+      "file": "images/records/characters/gi-10000026.webp",
+      "source": "assets/images/characters/xiao/icon-big"
+    },
+    "characters/gi-10000027": {
+      "file": "images/records/characters/gi-10000027.png",
+      "source": "assets/images/characters/ningguang/icon-big"
+    },
+    "characters/gi-10000029": {
+      "file": "images/records/characters/gi-10000029.webp",
+      "source": "assets/images/characters/klee/icon-big"
+    },
+    "characters/gi-10000030": {
+      "file": "images/records/characters/gi-10000030.png",
+      "source": "assets/images/characters/zhongli/icon-big"
+    },
+    "characters/gi-10000031": {
+      "file": "images/records/characters/gi-10000031.webp",
+      "source": "assets/images/characters/fischl/icon-big"
+    },
+    "characters/gi-10000032": {
+      "file": "images/records/characters/gi-10000032.webp",
+      "source": "assets/images/characters/bennett/icon-big"
+    },
+    "characters/gi-10000033": {
+      "file": "images/records/characters/gi-10000033.png",
+      "source": "assets/images/characters/tartaglia/icon-big"
+    },
+    "characters/gi-10000034": {
+      "file": "images/records/characters/gi-10000034.webp",
+      "source": "assets/images/characters/noelle/icon-big"
+    },
+    "characters/gi-10000035": {
+      "file": "images/records/characters/gi-10000035.webp",
+      "source": "assets/images/characters/qiqi/icon-big"
+    },
+    "characters/gi-10000036": {
+      "file": "images/records/characters/gi-10000036.webp",
+      "source": "assets/images/characters/chongyun/icon-big"
+    },
+    "characters/gi-10000037": {
+      "file": "images/records/characters/gi-10000037.webp",
+      "source": "assets/images/characters/ganyu/icon-big"
+    },
+    "characters/gi-10000038": {
+      "file": "images/records/characters/gi-10000038.webp",
+      "source": "assets/images/characters/albedo/icon-big"
+    },
+    "characters/gi-10000039": {
+      "file": "images/records/characters/gi-10000039.webp",
+      "source": "assets/images/characters/diona/icon-big"
+    },
+    "characters/gi-10000041": {
+      "file": "images/records/characters/gi-10000041.png",
+      "source": "assets/images/characters/mona/icon-big"
+    },
+    "characters/gi-10000042": {
+      "file": "images/records/characters/gi-10000042.webp",
+      "source": "assets/images/characters/keqing/icon-big"
+    },
+    "characters/gi-10000043": {
+      "file": "images/records/characters/gi-10000043.webp",
+      "source": "assets/images/characters/sucrose/icon-big"
+    },
+    "characters/gi-10000044": {
+      "file": "images/records/characters/gi-10000044.png",
+      "source": "assets/images/characters/xinyan/icon-big"
+    },
+    "characters/gi-10000045": {
+      "file": "images/records/characters/gi-10000045.png",
+      "source": "assets/images/characters/rosaria/icon-big"
+    },
+    "characters/gi-10000046": {
+      "file": "images/records/characters/gi-10000046.png",
+      "source": "assets/images/characters/hu-tao/icon-big"
+    },
+    "characters/gi-10000047": {
+      "file": "images/records/characters/gi-10000047.webp",
+      "source": "assets/images/characters/kazuha/icon-big"
+    },
+    "characters/gi-10000048": {
+      "file": "images/records/characters/gi-10000048.png",
+      "source": "assets/images/characters/yanfei/icon-big"
+    },
+    "characters/gi-10000049": {
+      "file": "images/records/characters/gi-10000049.png",
+      "source": "assets/images/characters/yoimiya/icon-big"
+    },
+    "characters/gi-10000050": {
+      "file": "images/records/characters/gi-10000050.png",
+      "source": "assets/images/characters/thoma/icon-big"
+    },
+    "characters/gi-10000051": {
+      "file": "images/records/characters/gi-10000051.webp",
+      "source": "assets/images/characters/eula/icon-big"
+    },
+    "characters/gi-10000052": {
+      "file": "images/records/characters/gi-10000052.webp",
+      "source": "assets/images/characters/raiden/icon-big"
+    },
+    "characters/gi-10000053": {
+      "file": "images/records/characters/gi-10000053.webp",
+      "source": "assets/images/characters/sayu/icon-big"
+    },
+    "characters/gi-10000054": {
+      "file": "images/records/characters/gi-10000054.webp",
+      "source": "assets/images/characters/kokomi/icon-big"
+    },
+    "characters/gi-10000055": {
+      "file": "images/records/characters/gi-10000055.webp",
+      "source": "assets/images/characters/gorou/icon-big"
+    },
+    "characters/gi-10000056": {
+      "file": "images/records/characters/gi-10000056.webp",
+      "source": "assets/images/characters/sara/icon-big"
+    },
+    "characters/gi-10000057": {
+      "file": "images/records/characters/gi-10000057.png",
+      "source": "assets/images/characters/arataki-itto/icon-big"
+    },
+    "characters/gi-10000058": {
+      "file": "images/records/characters/gi-10000058.webp",
+      "source": "assets/images/characters/yae-miko/icon-big"
+    },
+    "characters/gi-10000059": {
+      "file": "images/records/characters/gi-10000059.png",
+      "source": "assets/images/characters/shikanoin-heizou/icon-big"
+    },
+    "characters/gi-10000060": {
+      "file": "images/records/characters/gi-10000060.png",
+      "source": "assets/images/characters/yelan/icon-big"
+    },
+    "characters/gi-10000061": {
+      "file": "images/records/characters/gi-10000061.webp",
+      "source": "assets/images/characters/kirara/icon-big"
+    },
+    "characters/gi-10000063": {
+      "file": "images/records/characters/gi-10000063.webp",
+      "source": "assets/images/characters/shenhe/icon-big"
+    },
+    "characters/gi-10000064": {
+      "file": "images/records/characters/gi-10000064.webp",
+      "source": "assets/images/characters/yun-jin/icon-big"
+    },
+    "characters/gi-10000065": {
+      "file": "images/records/characters/gi-10000065.png",
+      "source": "assets/images/characters/kuki-shinobu/icon-big"
+    },
+    "characters/gi-10000066": {
+      "file": "images/records/characters/gi-10000066.png",
+      "source": "assets/images/characters/ayato/icon-big"
+    },
+    "characters/gi-10000067": {
+      "file": "images/records/characters/gi-10000067.png",
+      "source": "assets/images/characters/collei/icon-big"
+    },
+    "characters/gi-10000068": {
+      "file": "images/records/characters/gi-10000068.webp",
+      "source": "assets/images/characters/dori/icon-big"
+    },
+    "characters/gi-10000069": {
+      "file": "images/records/characters/gi-10000069.png",
+      "source": "assets/images/characters/tighnari/icon-big"
+    },
+    "characters/gi-10000070": {
+      "file": "images/records/characters/gi-10000070.webp",
+      "source": "assets/images/characters/nilou/icon-big"
+    },
+    "characters/gi-10000071": {
+      "file": "images/records/characters/gi-10000071.webp",
+      "source": "assets/images/characters/cyno/icon-big"
+    },
+    "characters/gi-10000072": {
+      "file": "images/records/characters/gi-10000072.webp",
+      "source": "assets/images/characters/candace/icon-big"
+    },
+    "characters/gi-10000073": {
+      "file": "images/records/characters/gi-10000073.webp",
+      "source": "assets/images/characters/nahida/icon-big"
+    },
+    "characters/gi-10000074": {
+      "file": "images/records/characters/gi-10000074.webp",
+      "source": "assets/images/characters/layla/icon-big"
+    },
+    "characters/gi-10000075": {
+      "file": "images/records/characters/gi-10000075.webp",
+      "source": "assets/images/characters/wanderer/icon-big"
+    },
+    "characters/gi-10000076": {
+      "file": "images/records/characters/gi-10000076.webp",
+      "source": "assets/images/characters/faruzan/icon-big"
+    },
+    "characters/gi-10000077": {
+      "file": "images/records/characters/gi-10000077.webp",
+      "source": "assets/images/characters/yaoyao/icon-big"
+    },
+    "characters/gi-10000078": {
+      "file": "images/records/characters/gi-10000078.webp",
+      "source": "assets/images/characters/alhaitham/icon-big"
+    },
+    "characters/gi-10000079": {
+      "file": "images/records/characters/gi-10000079.webp",
+      "source": "assets/images/characters/dehya/icon-big"
+    },
+    "characters/gi-10000080": {
+      "file": "images/records/characters/gi-10000080.webp",
+      "source": "assets/images/characters/mika/icon-big"
+    },
+    "characters/gi-10000081": {
+      "file": "images/records/characters/gi-10000081.webp",
+      "source": "assets/images/characters/kaveh/icon-big"
+    },
+    "characters/gi-10000082": {
+      "file": "images/records/characters/gi-10000082.webp",
+      "source": "assets/images/characters/baizhu/icon-big"
+    },
+    "characters/gi-10000083": {
+      "file": "images/records/characters/gi-10000083.webp",
+      "source": "assets/images/characters/lynette/icon-big"
+    },
+    "characters/gi-10000084": {
+      "file": "images/records/characters/gi-10000084.webp",
+      "source": "assets/images/characters/lyney/icon-big"
+    },
+    "characters/gi-10000085": {
+      "file": "images/records/characters/gi-10000085.webp",
+      "source": "assets/images/characters/freminet/icon-big"
+    },
+    "characters/gi-10000086": {
+      "file": "images/records/characters/gi-10000086.webp",
+      "source": "assets/images/characters/wriothesley/icon-big"
+    },
+    "characters/gi-10000087": {
+      "file": "images/records/characters/gi-10000087.webp",
+      "source": "assets/images/characters/neuvillette/icon-big"
+    },
+    "characters/gi-10000088": {
+      "file": "images/records/characters/gi-10000088.webp",
+      "source": "assets/images/characters/charlotte/icon-big"
+    },
+    "characters/gi-10000089": {
+      "file": "images/records/characters/gi-10000089.webp",
+      "source": "assets/images/characters/furina/icon-big"
+    },
+    "characters/gi-10000090": {
+      "file": "images/records/characters/gi-10000090.webp",
+      "source": "assets/images/characters/chevreuse/icon-big"
+    },
+    "characters/gi-10000091": {
+      "file": "images/records/characters/gi-10000091.png",
+      "source": "assets/images/characters/navia/icon-big"
+    },
+    "characters/gi-10000092": {
+      "file": "images/records/characters/gi-10000092.webp",
+      "source": "assets/images/characters/gaming/icon-big"
+    },
+    "characters/gi-10000093": {
+      "file": "images/records/characters/gi-10000093.webp",
+      "source": "assets/images/characters/xianyun/icon-big"
+    },
+    "characters/gi-10000094": {
+      "file": "images/records/characters/gi-10000094.webp",
+      "source": "assets/images/characters/chiori/icon-big"
+    },
+    "characters/gi-10000095": {
+      "file": "images/records/characters/gi-10000095.png",
+      "source": "assets/images/characters/sigewinne/icon-big"
+    },
+    "characters/gi-10000096": {
+      "file": "images/records/characters/gi-10000096.webp",
+      "source": "assets/images/characters/arlecchino/icon-big"
+    },
+    "characters/gi-10000097": {
+      "file": "images/records/characters/gi-10000097.png",
+      "source": "assets/images/characters/sethos/icon-big"
+    },
+    "characters/gi-10000098": {
+      "file": "images/records/characters/gi-10000098.png",
+      "source": "assets/images/characters/clorinde/icon-big"
+    },
+    "characters/gi-10000099": {
+      "file": "images/records/characters/gi-10000099.webp",
+      "source": "assets/images/characters/emilie/icon-big"
+    },
+    "characters/gi-10000100": {
+      "file": "images/records/characters/gi-10000100.webp",
+      "source": "assets/images/characters/kachina/icon-big"
+    },
+    "characters/gi-10000101": {
+      "file": "images/records/characters/gi-10000101.webp",
+      "source": "assets/images/characters/kinich/icon-big"
+    },
+    "characters/gi-10000102": {
+      "file": "images/records/characters/gi-10000102.webp",
+      "source": "assets/images/characters/mualani/icon-big"
+    },
+    "characters/gi-10000103": {
+      "file": "images/records/characters/gi-10000103.webp",
+      "source": "assets/images/characters/xilonen/icon-big"
+    },
+    "characters/gi-10000104": {
+      "file": "images/records/characters/gi-10000104.webp",
+      "source": "assets/images/characters/chasca/icon-big"
+    },
+    "characters/gi-10000105": {
+      "file": "images/records/characters/gi-10000105.webp",
+      "source": "assets/images/characters/ororon/icon-big"
+    },
+    "characters/gi-10000106": {
+      "file": "images/records/characters/gi-10000106.webp",
+      "source": "assets/images/characters/mavuika/icon-big"
+    },
+    "characters/gi-10000107": {
+      "file": "images/records/characters/gi-10000107.webp",
+      "source": "assets/images/characters/citlali/icon-big"
+    },
+    "characters/kaeya": {
+      "file": "images/records/characters/kaeya.png",
+      "source": "assets/images/characters/kaeya/icon-big"
+    },
+    "characters/kazuha": {
+      "file": "images/records/characters/kazuha.webp",
+      "source": "assets/images/characters/kazuha/icon-big"
+    },
+    "characters/venti": {
+      "file": "images/records/characters/venti.webp",
+      "source": "assets/images/characters/venti/icon-big"
+    },
+    "characters/xingqiu": {
+      "file": "images/records/characters/xingqiu.webp",
+      "source": "assets/images/characters/xingqiu/icon-big"
+    },
+    "materials/agnidus-chunk": {
+      "file": "images/records/materials/agnidus-chunk.png",
+      "source": "assets/images/materials/character-ascension/agnidus-agate-chunk"
+    },
+    "materials/agnidus-fragment": {
+      "file": "images/records/materials/agnidus-fragment.png",
+      "source": "assets/images/materials/character-ascension/agnidus-agate-fragment"
+    },
+    "materials/agnidus-sliver": {
+      "file": "images/records/materials/agnidus-sliver.png",
+      "source": "assets/images/materials/character-ascension/agnidus-agate-sliver"
+    },
+    "materials/dandelion-seed": {
+      "file": "images/records/materials/dandelion-seed.png",
+      "source": "assets/images/materials/local-specialties/dandelion-seed"
+    },
+    "materials/gi-100021": {
+      "file": "images/records/materials/gi-100021.png",
+      "source": "assets/images/materials/local-specialties/wolfhook"
+    },
+    "materials/gi-100022": {
+      "file": "images/records/materials/gi-100022.png",
+      "source": "assets/images/materials/local-specialties/valberry"
+    },
+    "materials/gi-100023": {
+      "file": "images/records/materials/gi-100023.png",
+      "source": "assets/images/materials/local-specialties/cecilia"
+    },
+    "materials/gi-100024": {
+      "file": "images/records/materials/gi-100024.png",
+      "source": "assets/images/materials/local-specialties/windwheel-aster"
+    },
+    "materials/gi-100025": {
+      "file": "images/records/materials/gi-100025.png",
+      "source": "assets/images/materials/local-specialties/philanemo-mushroom"
+    },
+    "materials/gi-100027": {
+      "file": "images/records/materials/gi-100027.png",
+      "source": "assets/images/materials/local-specialties/jueyun-chili"
+    },
+    "materials/gi-100028": {
+      "file": "images/records/materials/gi-100028.png",
+      "source": "assets/images/materials/local-specialties/noctilucous-jade"
+    },
+    "materials/gi-100029": {
+      "file": "images/records/materials/gi-100029.png",
+      "source": "assets/images/materials/local-specialties/silk-flower"
+    },
+    "materials/gi-100030": {
+      "file": "images/records/materials/gi-100030.png",
+      "source": "assets/images/materials/local-specialties/glaze-lily"
+    },
+    "materials/gi-100031": {
+      "file": "images/records/materials/gi-100031.png",
+      "source": "assets/images/materials/local-specialties/qingxin"
+    },
+    "materials/gi-100033": {
+      "file": "images/records/materials/gi-100033.png",
+      "source": "assets/images/materials/local-specialties/starconch"
+    },
+    "materials/gi-100034": {
+      "file": "images/records/materials/gi-100034.png",
+      "source": "assets/images/materials/local-specialties/violetgrass"
+    },
+    "materials/gi-100055": {
+      "file": "images/records/materials/gi-100055.png",
+      "source": "assets/images/materials/local-specialties/small-lamp-grass"
+    },
+    "materials/gi-100056": {
+      "file": "images/records/materials/gi-100056.png",
+      "source": "assets/images/materials/local-specialties/calla-lily"
+    },
+    "materials/gi-100058": {
+      "file": "images/records/materials/gi-100058.png",
+      "source": "assets/images/materials/local-specialties/cor-lapis"
+    },
+    "materials/gi-101201": {
+      "file": "images/records/materials/gi-101201.png",
+      "source": "assets/images/materials/local-specialties/onikabuto"
+    },
+    "materials/gi-101202": {
+      "file": "images/records/materials/gi-101202.png",
+      "source": "assets/images/materials/local-specialties/sakura-bloom"
+    },
+    "materials/gi-101203": {
+      "file": "images/records/materials/gi-101203.png",
+      "source": "assets/images/materials/local-specialties/crystal-marrow"
+    },
+    "materials/gi-101204": {
+      "file": "images/records/materials/gi-101204.png",
+      "source": "assets/images/materials/local-specialties/dendrobium"
+    },
+    "materials/gi-101205": {
+      "file": "images/records/materials/gi-101205.png",
+      "source": "assets/images/materials/local-specialties/naku-weed"
+    },
+    "materials/gi-101207": {
+      "file": "images/records/materials/gi-101207.png",
+      "source": "assets/images/materials/local-specialties/sango-pearl"
+    },
+    "materials/gi-101208": {
+      "file": "images/records/materials/gi-101208.png",
+      "source": "assets/images/materials/local-specialties/amakumo-fruit"
+    },
+    "materials/gi-101209": {
+      "file": "images/records/materials/gi-101209.png",
+      "source": "assets/images/materials/local-specialties/fluorescent-fungus"
+    },
+    "materials/gi-101213": {
+      "file": "images/records/materials/gi-101213.png",
+      "source": "assets/images/materials/local-specialties/rukkhashava-mushrooms"
+    },
+    "materials/gi-101214": {
+      "file": "images/records/materials/gi-101214.png",
+      "source": "assets/images/materials/local-specialties/padisarah"
+    },
+    "materials/gi-101215": {
+      "file": "images/records/materials/gi-101215.png",
+      "source": "assets/images/materials/local-specialties/nilotpala-lotus"
+    },
+    "materials/gi-101217": {
+      "file": "images/records/materials/gi-101217.png",
+      "source": "assets/images/materials/local-specialties/kalpalata-lotus"
+    },
+    "materials/gi-101220": {
+      "file": "images/records/materials/gi-101220.png",
+      "source": "assets/images/materials/local-specialties/henna-berry"
+    },
+    "materials/gi-101222": {
+      "file": "images/records/materials/gi-101222.png",
+      "source": "assets/images/materials/local-specialties/sand-grease-pupa"
+    },
+    "materials/gi-101223": {
+      "file": "images/records/materials/gi-101223.png",
+      "source": "assets/images/materials/local-specialties/mourning-flower"
+    },
+    "materials/gi-101225": {
+      "file": "images/records/materials/gi-101225.png",
+      "source": "assets/images/materials/local-specialties/scarab"
+    },
+    "materials/gi-101232": {
+      "file": "images/records/materials/gi-101232.png",
+      "source": "assets/images/materials/local-specialties/beryl-conch"
+    },
+    "materials/gi-101233": {
+      "file": "images/records/materials/gi-101233.png",
+      "source": "assets/images/materials/local-specialties/romaritime-flower"
+    },
+    "materials/gi-101235": {
+      "file": "images/records/materials/gi-101235.png",
+      "source": "assets/images/materials/local-specialties/lumidouce-bell"
+    },
+    "materials/gi-101237": {
+      "file": "images/records/materials/gi-101237.png",
+      "source": "assets/images/materials/local-specialties/lumitoile"
+    },
+    "materials/gi-101238": {
+      "file": "images/records/materials/gi-101238.png",
+      "source": "assets/images/materials/local-specialties/lakelight-lily"
+    },
+    "materials/gi-101239": {
+      "file": "images/records/materials/gi-101239.png",
+      "source": "assets/images/materials/local-specialties/subdetection-unit"
+    },
+    "materials/gi-101240": {
+      "file": "images/records/materials/gi-101240.png",
+      "source": "assets/images/materials/local-specialties/spring-of-the-first-dewdrop"
+    },
+    "materials/gi-101241": {
+      "file": "images/records/materials/gi-101241.png",
+      "source": "assets/images/materials/local-specialties/clearwater-jade"
+    },
+    "materials/gi-104001": {
+      "file": "images/records/materials/gi-104001.png",
+      "source": "assets/images/materials/character-experience/wanderer-s-advice"
+    },
+    "materials/gi-104002": {
+      "file": "images/records/materials/gi-104002.png",
+      "source": "assets/images/materials/character-experience/adventurer-s-experience"
+    },
+    "materials/gi-104003": {
+      "file": "images/records/materials/gi-104003.png",
+      "source": "assets/images/materials/character-experience/hero-s-wit"
+    },
+    "materials/gi-104011": {
+      "file": "images/records/materials/gi-104011.png",
+      "source": "assets/images/materials/weapon-experience/enhancement-ore"
+    },
+    "materials/gi-104012": {
+      "file": "images/records/materials/gi-104012.png",
+      "source": "assets/images/materials/weapon-experience/fine-enhancement-ore"
+    },
+    "materials/gi-104013": {
+      "file": "images/records/materials/gi-104013.png",
+      "source": "assets/images/materials/weapon-experience/mystic-enhancement-ore"
+    },
+    "materials/gi-104101": {
+      "file": "images/records/materials/gi-104101.png",
+      "source": "assets/images/materials/weapon-ascension/brilliant-diamond-sliver"
+    },
+    "materials/gi-104102": {
+      "file": "images/records/materials/gi-104102.png",
+      "source": "assets/images/materials/weapon-ascension/brilliant-diamond-fragment"
+    },
+    "materials/gi-104103": {
+      "file": "images/records/materials/gi-104103.png",
+      "source": "assets/images/materials/weapon-ascension/brilliant-diamond-chunk"
+    },
+    "materials/gi-104104": {
+      "file": "images/records/materials/gi-104104.png",
+      "source": "assets/images/materials/weapon-ascension/brilliant-diamond-gemstone"
+    },
+    "materials/gi-104114": {
+      "file": "images/records/materials/gi-104114.png",
+      "source": "assets/images/materials/character-ascension/agnidus-agate-gemstone"
+    },
+    "materials/gi-104124": {
+      "file": "images/records/materials/gi-104124.png",
+      "source": "assets/images/materials/character-ascension/varunada-lazurite-gemstone"
+    },
+    "materials/gi-104134": {
+      "file": "images/records/materials/gi-104134.png",
+      "source": "assets/images/materials/character-ascension/nagadus-emerald-gemstone"
+    },
+    "materials/gi-104144": {
+      "file": "images/records/materials/gi-104144.png",
+      "source": "assets/images/materials/character-ascension/vajrada-amethyst-gemstone"
+    },
+    "materials/gi-104154": {
+      "file": "images/records/materials/gi-104154.png",
+      "source": "assets/images/materials/character-ascension/vayuda-turquoise-gemstone"
+    },
+    "materials/gi-104164": {
+      "file": "images/records/materials/gi-104164.png",
+      "source": "assets/images/materials/character-ascension/shivada-jade-gemstone"
+    },
+    "materials/gi-104174": {
+      "file": "images/records/materials/gi-104174.png",
+      "source": "assets/images/materials/character-ascension/prithiva-topaz-gemstone"
+    },
+    "materials/gi-104301": {
+      "file": "images/records/materials/gi-104301.png",
+      "source": "assets/images/materials/talent-book/teachings-of-freedom"
+    },
+    "materials/gi-104302": {
+      "file": "images/records/materials/gi-104302.png",
+      "source": "assets/images/materials/talent-book/guide-to-freedom"
+    },
+    "materials/gi-104303": {
+      "file": "images/records/materials/gi-104303.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-freedom"
+    },
+    "materials/gi-104304": {
+      "file": "images/records/materials/gi-104304.png",
+      "source": "assets/images/materials/talent-book/teachings-of-resistance"
+    },
+    "materials/gi-104305": {
+      "file": "images/records/materials/gi-104305.png",
+      "source": "assets/images/materials/talent-book/guide-to-resistance"
+    },
+    "materials/gi-104306": {
+      "file": "images/records/materials/gi-104306.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-resistance"
+    },
+    "materials/gi-104307": {
+      "file": "images/records/materials/gi-104307.png",
+      "source": "assets/images/materials/talent-book/teachings-of-ballad"
+    },
+    "materials/gi-104308": {
+      "file": "images/records/materials/gi-104308.png",
+      "source": "assets/images/materials/talent-book/guide-to-ballad"
+    },
+    "materials/gi-104309": {
+      "file": "images/records/materials/gi-104309.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-ballad"
+    },
+    "materials/gi-104310": {
+      "file": "images/records/materials/gi-104310.png",
+      "source": "assets/images/materials/talent-book/teachings-of-prosperity"
+    },
+    "materials/gi-104311": {
+      "file": "images/records/materials/gi-104311.png",
+      "source": "assets/images/materials/talent-book/guide-to-prosperity"
+    },
+    "materials/gi-104312": {
+      "file": "images/records/materials/gi-104312.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-prosperity"
+    },
+    "materials/gi-104313": {
+      "file": "images/records/materials/gi-104313.png",
+      "source": "assets/images/materials/talent-book/teachings-of-diligence"
+    },
+    "materials/gi-104314": {
+      "file": "images/records/materials/gi-104314.png",
+      "source": "assets/images/materials/talent-book/guide-to-diligence"
+    },
+    "materials/gi-104315": {
+      "file": "images/records/materials/gi-104315.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-diligence"
+    },
+    "materials/gi-104316": {
+      "file": "images/records/materials/gi-104316.png",
+      "source": "assets/images/materials/talent-book/teachings-of-gold"
+    },
+    "materials/gi-104317": {
+      "file": "images/records/materials/gi-104317.png",
+      "source": "assets/images/materials/talent-book/guide-to-gold"
+    },
+    "materials/gi-104318": {
+      "file": "images/records/materials/gi-104318.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-gold"
+    },
+    "materials/gi-104319": {
+      "file": "images/records/materials/gi-104319.png",
+      "source": "assets/images/materials/talent-book/crown-of-insight"
+    },
+    "materials/gi-104320": {
+      "file": "images/records/materials/gi-104320.png",
+      "source": "assets/images/materials/talent-book/teachings-of-transience"
+    },
+    "materials/gi-104321": {
+      "file": "images/records/materials/gi-104321.png",
+      "source": "assets/images/materials/talent-book/guide-to-transience"
+    },
+    "materials/gi-104322": {
+      "file": "images/records/materials/gi-104322.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-transience"
+    },
+    "materials/gi-104323": {
+      "file": "images/records/materials/gi-104323.png",
+      "source": "assets/images/materials/talent-book/teachings-of-elegance"
+    },
+    "materials/gi-104324": {
+      "file": "images/records/materials/gi-104324.png",
+      "source": "assets/images/materials/talent-book/guide-to-elegance"
+    },
+    "materials/gi-104325": {
+      "file": "images/records/materials/gi-104325.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-elegance"
+    },
+    "materials/gi-104326": {
+      "file": "images/records/materials/gi-104326.png",
+      "source": "assets/images/materials/talent-book/teachings-of-light"
+    },
+    "materials/gi-104327": {
+      "file": "images/records/materials/gi-104327.png",
+      "source": "assets/images/materials/talent-book/guide-to-light"
+    },
+    "materials/gi-104328": {
+      "file": "images/records/materials/gi-104328.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-light"
+    },
+    "materials/gi-104329": {
+      "file": "images/records/materials/gi-104329.webp",
+      "source": "assets/images/materials/talent-book/teachings-of-admonition"
+    },
+    "materials/gi-104330": {
+      "file": "images/records/materials/gi-104330.webp",
+      "source": "assets/images/materials/talent-book/guide-to-admonition"
+    },
+    "materials/gi-104331": {
+      "file": "images/records/materials/gi-104331.webp",
+      "source": "assets/images/materials/talent-book/philosophies-of-admonition"
+    },
+    "materials/gi-104332": {
+      "file": "images/records/materials/gi-104332.webp",
+      "source": "assets/images/materials/talent-book/teachings-of-ingenuity"
+    },
+    "materials/gi-104333": {
+      "file": "images/records/materials/gi-104333.webp",
+      "source": "assets/images/materials/talent-book/guide-to-ingenuity"
+    },
+    "materials/gi-104334": {
+      "file": "images/records/materials/gi-104334.webp",
+      "source": "assets/images/materials/talent-book/philosophies-of-ingenuity"
+    },
+    "materials/gi-104335": {
+      "file": "images/records/materials/gi-104335.webp",
+      "source": "assets/images/materials/talent-book/teachings-of-praxis"
+    },
+    "materials/gi-104336": {
+      "file": "images/records/materials/gi-104336.webp",
+      "source": "assets/images/materials/talent-book/guide-to-praxis"
+    },
+    "materials/gi-104337": {
+      "file": "images/records/materials/gi-104337.webp",
+      "source": "assets/images/materials/talent-book/philosophies-of-praxis"
+    },
+    "materials/gi-104338": {
+      "file": "images/records/materials/gi-104338.png",
+      "source": "assets/images/materials/talent-book/teachings-of-equity"
+    },
+    "materials/gi-104339": {
+      "file": "images/records/materials/gi-104339.png",
+      "source": "assets/images/materials/talent-book/guide-to-equity"
+    },
+    "materials/gi-104340": {
+      "file": "images/records/materials/gi-104340.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-equity"
+    },
+    "materials/gi-104341": {
+      "file": "images/records/materials/gi-104341.png",
+      "source": "assets/images/materials/talent-book/teachings-of-justice"
+    },
+    "materials/gi-104342": {
+      "file": "images/records/materials/gi-104342.png",
+      "source": "assets/images/materials/talent-book/guide-to-justice"
+    },
+    "materials/gi-104343": {
+      "file": "images/records/materials/gi-104343.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-justice"
+    },
+    "materials/gi-104344": {
+      "file": "images/records/materials/gi-104344.png",
+      "source": "assets/images/materials/talent-book/teachings-of-order"
+    },
+    "materials/gi-104345": {
+      "file": "images/records/materials/gi-104345.png",
+      "source": "assets/images/materials/talent-book/guide-to-order"
+    },
+    "materials/gi-104346": {
+      "file": "images/records/materials/gi-104346.png",
+      "source": "assets/images/materials/talent-book/philosophies-of-order"
+    },
+    "materials/gi-112002": {
+      "file": "images/records/materials/gi-112002.png",
+      "source": "assets/images/materials/common-ascension/slime-condensate"
+    },
+    "materials/gi-112003": {
+      "file": "images/records/materials/gi-112003.png",
+      "source": "assets/images/materials/common-ascension/slime-secretions"
+    },
+    "materials/gi-112004": {
+      "file": "images/records/materials/gi-112004.png",
+      "source": "assets/images/materials/common-ascension/slime-concentrate"
+    },
+    "materials/gi-112005": {
+      "file": "images/records/materials/gi-112005.png",
+      "source": "assets/images/materials/common-ascension/damaged-mask"
+    },
+    "materials/gi-112006": {
+      "file": "images/records/materials/gi-112006.png",
+      "source": "assets/images/materials/common-ascension/stained-mask"
+    },
+    "materials/gi-112007": {
+      "file": "images/records/materials/gi-112007.png",
+      "source": "assets/images/materials/common-ascension/ominous-mask"
+    },
+    "materials/gi-112008": {
+      "file": "images/records/materials/gi-112008.png",
+      "source": "assets/images/materials/common-ascension/divining-scroll"
+    },
+    "materials/gi-112009": {
+      "file": "images/records/materials/gi-112009.png",
+      "source": "assets/images/materials/common-ascension/sealed-scroll"
+    },
+    "materials/gi-112010": {
+      "file": "images/records/materials/gi-112010.png",
+      "source": "assets/images/materials/common-ascension/forbidden-curse-scroll"
+    },
+    "materials/gi-112011": {
+      "file": "images/records/materials/gi-112011.png",
+      "source": "assets/images/materials/common-ascension/firm-arrowhead"
+    },
+    "materials/gi-112012": {
+      "file": "images/records/materials/gi-112012.png",
+      "source": "assets/images/materials/common-ascension/sharp-arrowhead"
+    },
+    "materials/gi-112013": {
+      "file": "images/records/materials/gi-112013.png",
+      "source": "assets/images/materials/common-ascension/weathered-arrowhead"
+    },
+    "materials/gi-112014": {
+      "file": "images/records/materials/gi-112014.png",
+      "source": "assets/images/materials/common-ascension/heavy-horn"
+    },
+    "materials/gi-112015": {
+      "file": "images/records/materials/gi-112015.png",
+      "source": "assets/images/materials/common-ascension/black-bronze-horn"
+    },
+    "materials/gi-112016": {
+      "file": "images/records/materials/gi-112016.png",
+      "source": "assets/images/materials/common-ascension/black-crystal-horn"
+    },
+    "materials/gi-112017": {
+      "file": "images/records/materials/gi-112017.png",
+      "source": "assets/images/materials/common-ascension/gloomy-statuette"
+    },
+    "materials/gi-112018": {
+      "file": "images/records/materials/gi-112018.png",
+      "source": "assets/images/materials/common-ascension/dark-statuette"
+    },
+    "materials/gi-112019": {
+      "file": "images/records/materials/gi-112019.png",
+      "source": "assets/images/materials/common-ascension/deathly-statuette"
+    },
+    "materials/gi-112020": {
+      "file": "images/records/materials/gi-112020.png",
+      "source": "assets/images/materials/common-ascension/dead-ley-line-branch"
+    },
+    "materials/gi-112021": {
+      "file": "images/records/materials/gi-112021.png",
+      "source": "assets/images/materials/common-ascension/dead-ley-line-leaves"
+    },
+    "materials/gi-112022": {
+      "file": "images/records/materials/gi-112022.png",
+      "source": "assets/images/materials/common-ascension/ley-line-sprout"
+    },
+    "materials/gi-112023": {
+      "file": "images/records/materials/gi-112023.png",
+      "source": "assets/images/materials/common-ascension/chaos-device"
+    },
+    "materials/gi-112024": {
+      "file": "images/records/materials/gi-112024.png",
+      "source": "assets/images/materials/common-ascension/chaos-circuit"
+    },
+    "materials/gi-112025": {
+      "file": "images/records/materials/gi-112025.png",
+      "source": "assets/images/materials/common-ascension/chaos-core"
+    },
+    "materials/gi-112026": {
+      "file": "images/records/materials/gi-112026.png",
+      "source": "assets/images/materials/common-ascension/mist-grass-pollen"
+    },
+    "materials/gi-112027": {
+      "file": "images/records/materials/gi-112027.png",
+      "source": "assets/images/materials/common-ascension/mist-grass"
+    },
+    "materials/gi-112028": {
+      "file": "images/records/materials/gi-112028.png",
+      "source": "assets/images/materials/common-ascension/mist-grass-wick"
+    },
+    "materials/gi-112029": {
+      "file": "images/records/materials/gi-112029.png",
+      "source": "assets/images/materials/common-ascension/hunter-s-sacrificial-knife"
+    },
+    "materials/gi-112030": {
+      "file": "images/records/materials/gi-112030.png",
+      "source": "assets/images/materials/common-ascension/agent-s-sacrificial-knife"
+    },
+    "materials/gi-112031": {
+      "file": "images/records/materials/gi-112031.png",
+      "source": "assets/images/materials/common-ascension/inspector-s-sacrificial-knife"
+    },
+    "materials/gi-112032": {
+      "file": "images/records/materials/gi-112032.png",
+      "source": "assets/images/materials/common-ascension/recruit-s-insignia"
+    },
+    "materials/gi-112033": {
+      "file": "images/records/materials/gi-112033.png",
+      "source": "assets/images/materials/common-ascension/sergeant-s-insignia"
+    },
+    "materials/gi-112034": {
+      "file": "images/records/materials/gi-112034.png",
+      "source": "assets/images/materials/common-ascension/lieutenant-s-insignia"
+    },
+    "materials/gi-112035": {
+      "file": "images/records/materials/gi-112035.png",
+      "source": "assets/images/materials/common-ascension/treasure-hoarder-insignia"
+    },
+    "materials/gi-112036": {
+      "file": "images/records/materials/gi-112036.png",
+      "source": "assets/images/materials/common-ascension/silver-raven-insignia"
+    },
+    "materials/gi-112037": {
+      "file": "images/records/materials/gi-112037.png",
+      "source": "assets/images/materials/common-ascension/golden-raven-insignia"
+    },
+    "materials/gi-112038": {
+      "file": "images/records/materials/gi-112038.png",
+      "source": "assets/images/materials/common-ascension/whopperflower-nectar"
+    },
+    "materials/gi-112039": {
+      "file": "images/records/materials/gi-112039.png",
+      "source": "assets/images/materials/common-ascension/shimmering-nectar"
+    },
+    "materials/gi-112040": {
+      "file": "images/records/materials/gi-112040.png",
+      "source": "assets/images/materials/common-ascension/energy-nectar"
+    },
+    "materials/gi-112041": {
+      "file": "images/records/materials/gi-112041.png",
+      "source": "assets/images/materials/common-ascension/fragile-bone-shard"
+    },
+    "materials/gi-112042": {
+      "file": "images/records/materials/gi-112042.png",
+      "source": "assets/images/materials/common-ascension/sturdy-bone-shard"
+    },
+    "materials/gi-112043": {
+      "file": "images/records/materials/gi-112043.png",
+      "source": "assets/images/materials/common-ascension/fossilized-bone-shard"
+    },
+    "materials/gi-112044": {
+      "file": "images/records/materials/gi-112044.png",
+      "source": "assets/images/materials/common-ascension/old-handguard"
+    },
+    "materials/gi-112045": {
+      "file": "images/records/materials/gi-112045.png",
+      "source": "assets/images/materials/common-ascension/kageuchi-handguard"
+    },
+    "materials/gi-112046": {
+      "file": "images/records/materials/gi-112046.png",
+      "source": "assets/images/materials/common-ascension/famed-handguard"
+    },
+    "materials/gi-112047": {
+      "file": "images/records/materials/gi-112047.png",
+      "source": "assets/images/materials/common-ascension/chaos-gear"
+    },
+    "materials/gi-112048": {
+      "file": "images/records/materials/gi-112048.png",
+      "source": "assets/images/materials/common-ascension/chaos-axis"
+    },
+    "materials/gi-112049": {
+      "file": "images/records/materials/gi-112049.png",
+      "source": "assets/images/materials/common-ascension/chaos-oculus"
+    },
+    "materials/gi-112050": {
+      "file": "images/records/materials/gi-112050.png",
+      "source": "assets/images/materials/common-ascension/dismal-prism"
+    },
+    "materials/gi-112051": {
+      "file": "images/records/materials/gi-112051.png",
+      "source": "assets/images/materials/common-ascension/crystal-prism"
+    },
+    "materials/gi-112052": {
+      "file": "images/records/materials/gi-112052.png",
+      "source": "assets/images/materials/common-ascension/polarizing-prism"
+    },
+    "materials/gi-112053": {
+      "file": "images/records/materials/gi-112053.png",
+      "source": "assets/images/materials/common-ascension/spectral-husk"
+    },
+    "materials/gi-112054": {
+      "file": "images/records/materials/gi-112054.png",
+      "source": "assets/images/materials/common-ascension/spectral-heart"
+    },
+    "materials/gi-112055": {
+      "file": "images/records/materials/gi-112055.png",
+      "source": "assets/images/materials/common-ascension/spectral-nucleus"
+    },
+    "materials/gi-112056": {
+      "file": "images/records/materials/gi-112056.png",
+      "source": "assets/images/materials/common-ascension/concealed-claw"
+    },
+    "materials/gi-112057": {
+      "file": "images/records/materials/gi-112057.png",
+      "source": "assets/images/materials/common-ascension/concealed-unguis"
+    },
+    "materials/gi-112058": {
+      "file": "images/records/materials/gi-112058.png",
+      "source": "assets/images/materials/common-ascension/concealed-talon"
+    },
+    "materials/gi-112059": {
+      "file": "images/records/materials/gi-112059.png",
+      "source": "assets/images/materials/common-ascension/fungal-spores"
+    },
+    "materials/gi-112060": {
+      "file": "images/records/materials/gi-112060.png",
+      "source": "assets/images/materials/common-ascension/luminescent-pollen"
+    },
+    "materials/gi-112061": {
+      "file": "images/records/materials/gi-112061.png",
+      "source": "assets/images/materials/common-ascension/crystalline-cyst-dust"
+    },
+    "materials/gi-112062": {
+      "file": "images/records/materials/gi-112062.png",
+      "source": "assets/images/materials/common-ascension/inactivated-fungal-nucleus"
+    },
+    "materials/gi-112063": {
+      "file": "images/records/materials/gi-112063.png",
+      "source": "assets/images/materials/common-ascension/dormant-fungal-nucleus"
+    },
+    "materials/gi-112064": {
+      "file": "images/records/materials/gi-112064.png",
+      "source": "assets/images/materials/common-ascension/robust-fungal-nucleus"
+    },
+    "materials/gi-112065": {
+      "file": "images/records/materials/gi-112065.png",
+      "source": "assets/images/materials/common-ascension/faded-red-satin"
+    },
+    "materials/gi-112066": {
+      "file": "images/records/materials/gi-112066.png",
+      "source": "assets/images/materials/common-ascension/trimmed-red-silk"
+    },
+    "materials/gi-112067": {
+      "file": "images/records/materials/gi-112067.png",
+      "source": "assets/images/materials/common-ascension/rich-red-brocade"
+    },
+    "materials/gi-112068": {
+      "file": "images/records/materials/gi-112068.png",
+      "source": "assets/images/materials/common-ascension/chaos-storage"
+    },
+    "materials/gi-112069": {
+      "file": "images/records/materials/gi-112069.png",
+      "source": "assets/images/materials/common-ascension/chaos-module"
+    },
+    "materials/gi-112070": {
+      "file": "images/records/materials/gi-112070.png",
+      "source": "assets/images/materials/common-ascension/chaos-bolt"
+    },
+    "materials/gi-112071": {
+      "file": "images/records/materials/gi-112071.png",
+      "source": "assets/images/materials/common-ascension/damaged-prism"
+    },
+    "materials/gi-112072": {
+      "file": "images/records/materials/gi-112072.png",
+      "source": "assets/images/materials/common-ascension/turbid-prism"
+    },
+    "materials/gi-112073": {
+      "file": "images/records/materials/gi-112073.png",
+      "source": "assets/images/materials/common-ascension/radiant-prism"
+    },
+    "materials/gi-112074": {
+      "file": "images/records/materials/gi-112074.png",
+      "source": "assets/images/materials/common-ascension/desiccated-shell"
+    },
+    "materials/gi-112075": {
+      "file": "images/records/materials/gi-112075.png",
+      "source": "assets/images/materials/common-ascension/sturdy-shell"
+    },
+    "materials/gi-112076": {
+      "file": "images/records/materials/gi-112076.png",
+      "source": "assets/images/materials/common-ascension/marked-shell"
+    },
+    "materials/gi-112077": {
+      "file": "images/records/materials/gi-112077.png",
+      "source": "assets/images/materials/common-ascension/a-flower-yet-to-bloom"
+    },
+    "materials/gi-112078": {
+      "file": "images/records/materials/gi-112078.png",
+      "source": "assets/images/materials/common-ascension/treasured-flower"
+    },
+    "materials/gi-112079": {
+      "file": "images/records/materials/gi-112079.png",
+      "source": "assets/images/materials/common-ascension/wanderer-s-blooming-flower"
+    },
+    "materials/gi-112080": {
+      "file": "images/records/materials/gi-112080.png",
+      "source": "assets/images/materials/common-ascension/transoceanic-pearl"
+    },
+    "materials/gi-112081": {
+      "file": "images/records/materials/gi-112081.png",
+      "source": "assets/images/materials/common-ascension/transoceanic-chunk"
+    },
+    "materials/gi-112082": {
+      "file": "images/records/materials/gi-112082.png",
+      "source": "assets/images/materials/common-ascension/xenochromatic-crystal"
+    },
+    "materials/gi-112083": {
+      "file": "images/records/materials/gi-112083.png",
+      "source": "assets/images/materials/common-ascension/meshing-gear"
+    },
+    "materials/gi-112084": {
+      "file": "images/records/materials/gi-112084.png",
+      "source": "assets/images/materials/common-ascension/mechanical-spur-gear"
+    },
+    "materials/gi-112085": {
+      "file": "images/records/materials/gi-112085.png",
+      "source": "assets/images/materials/common-ascension/artificed-dynamic-gear"
+    },
+    "materials/gi-112086": {
+      "file": "images/records/materials/gi-112086.png",
+      "source": "assets/images/materials/common-ascension/drop-of-tainted-water"
+    },
+    "materials/gi-112087": {
+      "file": "images/records/materials/gi-112087.png",
+      "source": "assets/images/materials/common-ascension/scoop-of-tainted-water"
+    },
+    "materials/gi-112088": {
+      "file": "images/records/materials/gi-112088.png",
+      "source": "assets/images/materials/common-ascension/newborn-tainted-hydro-phantasm"
+    },
+    "materials/gi-112089": {
+      "file": "images/records/materials/gi-112089.png",
+      "source": "assets/images/materials/common-ascension/rift-core"
+    },
+    "materials/gi-112090": {
+      "file": "images/records/materials/gi-112090.png",
+      "source": "assets/images/materials/common-ascension/foreign-synapse"
+    },
+    "materials/gi-112091": {
+      "file": "images/records/materials/gi-112091.png",
+      "source": "assets/images/materials/common-ascension/alien-life-core"
+    },
+    "materials/gi-112092": {
+      "file": "images/records/materials/gi-112092.png",
+      "source": "assets/images/materials/common-ascension/old-operative-s-pocket-watch"
+    },
+    "materials/gi-112093": {
+      "file": "images/records/materials/gi-112093.png",
+      "source": "assets/images/materials/common-ascension/operative-s-standard-pocket-watch"
+    },
+    "materials/gi-112094": {
+      "file": "images/records/materials/gi-112094.png",
+      "source": "assets/images/materials/common-ascension/operative-s-constancy"
+    },
+    "materials/gi-112098": {
+      "file": "images/records/materials/gi-112098.webp",
+      "source": "assets/images/materials/common-ascension/ruined-hilt"
+    },
+    "materials/gi-112099": {
+      "file": "images/records/materials/gi-112099.webp",
+      "source": "assets/images/materials/common-ascension/splintered-hilt"
+    },
+    "materials/gi-112100": {
+      "file": "images/records/materials/gi-112100.webp",
+      "source": "assets/images/materials/common-ascension/still-smoldering-hilt"
+    },
+    "materials/gi-114001": {
+      "file": "images/records/materials/gi-114001.png",
+      "source": "assets/images/materials/weapon-ascension/tile-of-decarabian-s-tower"
+    },
+    "materials/gi-114002": {
+      "file": "images/records/materials/gi-114002.png",
+      "source": "assets/images/materials/weapon-ascension/debris-of-decarabian-s-city"
+    },
+    "materials/gi-114003": {
+      "file": "images/records/materials/gi-114003.webp",
+      "source": "assets/images/materials/weapon-ascension/fragment-of-decarabian-s-epic"
+    },
+    "materials/gi-114004": {
+      "file": "images/records/materials/gi-114004.png",
+      "source": "assets/images/materials/weapon-ascension/scattered-piece-of-decarabian-s-dream"
+    },
+    "materials/gi-114005": {
+      "file": "images/records/materials/gi-114005.png",
+      "source": "assets/images/materials/weapon-ascension/boreal-wolf-s-milk-tooth"
+    },
+    "materials/gi-114006": {
+      "file": "images/records/materials/gi-114006.webp",
+      "source": "assets/images/materials/weapon-ascension/boreal-wolf-s-cracked-tooth"
+    },
+    "materials/gi-114007": {
+      "file": "images/records/materials/gi-114007.png",
+      "source": "assets/images/materials/weapon-ascension/boreal-wolf-s-broken-fang"
+    },
+    "materials/gi-114008": {
+      "file": "images/records/materials/gi-114008.png",
+      "source": "assets/images/materials/weapon-ascension/boreal-wolf-s-nostalgia"
+    },
+    "materials/gi-114009": {
+      "file": "images/records/materials/gi-114009.webp",
+      "source": "assets/images/materials/weapon-ascension/fetters-of-the-dandelion-gladiator"
+    },
+    "materials/gi-114010": {
+      "file": "images/records/materials/gi-114010.png",
+      "source": "assets/images/materials/weapon-ascension/chains-of-the-dandelion-gladiator"
+    },
+    "materials/gi-114011": {
+      "file": "images/records/materials/gi-114011.webp",
+      "source": "assets/images/materials/weapon-ascension/shackles-of-the-dandelion-gladiator"
+    },
+    "materials/gi-114012": {
+      "file": "images/records/materials/gi-114012.png",
+      "source": "assets/images/materials/weapon-ascension/dream-of-the-dandelion-gladiator"
+    },
+    "materials/gi-114013": {
+      "file": "images/records/materials/gi-114013.png",
+      "source": "assets/images/materials/weapon-ascension/luminous-sands-from-guyun"
+    },
+    "materials/gi-114014": {
+      "file": "images/records/materials/gi-114014.png",
+      "source": "assets/images/materials/weapon-ascension/lustrous-stone-from-guyun"
+    },
+    "materials/gi-114015": {
+      "file": "images/records/materials/gi-114015.png",
+      "source": "assets/images/materials/weapon-ascension/relic-from-guyun"
+    },
+    "materials/gi-114016": {
+      "file": "images/records/materials/gi-114016.png",
+      "source": "assets/images/materials/weapon-ascension/divine-body-from-guyun"
+    },
+    "materials/gi-114017": {
+      "file": "images/records/materials/gi-114017.png",
+      "source": "assets/images/materials/weapon-ascension/mist-veiled-lead-elixir"
+    },
+    "materials/gi-114018": {
+      "file": "images/records/materials/gi-114018.png",
+      "source": "assets/images/materials/weapon-ascension/mist-veiled-mercury-elixir"
+    },
+    "materials/gi-114019": {
+      "file": "images/records/materials/gi-114019.png",
+      "source": "assets/images/materials/weapon-ascension/mist-veiled-gold-elixir"
+    },
+    "materials/gi-114020": {
+      "file": "images/records/materials/gi-114020.png",
+      "source": "assets/images/materials/weapon-ascension/mist-veiled-primo-elixir"
+    },
+    "materials/gi-114021": {
+      "file": "images/records/materials/gi-114021.png",
+      "source": "assets/images/materials/weapon-ascension/grain-of-aerosiderite"
+    },
+    "materials/gi-114022": {
+      "file": "images/records/materials/gi-114022.png",
+      "source": "assets/images/materials/weapon-ascension/piece-of-aerosiderite"
+    },
+    "materials/gi-114023": {
+      "file": "images/records/materials/gi-114023.png",
+      "source": "assets/images/materials/weapon-ascension/bit-of-aerosiderite"
+    },
+    "materials/gi-114024": {
+      "file": "images/records/materials/gi-114024.png",
+      "source": "assets/images/materials/weapon-ascension/chunk-of-aerosiderite"
+    },
+    "materials/gi-114025": {
+      "file": "images/records/materials/gi-114025.png",
+      "source": "assets/images/materials/weapon-ascension/coral-branch-of-a-distant-sea"
+    },
+    "materials/gi-114026": {
+      "file": "images/records/materials/gi-114026.png",
+      "source": "assets/images/materials/weapon-ascension/jeweled-branch-of-a-distant-sea"
+    },
+    "materials/gi-114027": {
+      "file": "images/records/materials/gi-114027.png",
+      "source": "assets/images/materials/weapon-ascension/jade-branch-of-a-distant-sea"
+    },
+    "materials/gi-114028": {
+      "file": "images/records/materials/gi-114028.png",
+      "source": "assets/images/materials/weapon-ascension/golden-branch-of-a-distant-sea"
+    },
+    "materials/gi-114029": {
+      "file": "images/records/materials/gi-114029.png",
+      "source": "assets/images/materials/weapon-ascension/narukami-s-wisdom"
+    },
+    "materials/gi-114030": {
+      "file": "images/records/materials/gi-114030.png",
+      "source": "assets/images/materials/weapon-ascension/narukami-s-joy"
+    },
+    "materials/gi-114031": {
+      "file": "images/records/materials/gi-114031.png",
+      "source": "assets/images/materials/weapon-ascension/narukami-s-affection"
+    },
+    "materials/gi-114032": {
+      "file": "images/records/materials/gi-114032.png",
+      "source": "assets/images/materials/weapon-ascension/narukami-s-valor"
+    },
+    "materials/gi-114033": {
+      "file": "images/records/materials/gi-114033.png",
+      "source": "assets/images/materials/weapon-ascension/mask-of-the-wicked-lieutenant"
+    },
+    "materials/gi-114034": {
+      "file": "images/records/materials/gi-114034.png",
+      "source": "assets/images/materials/weapon-ascension/mask-of-the-tiger-s-bite"
+    },
+    "materials/gi-114035": {
+      "file": "images/records/materials/gi-114035.png",
+      "source": "assets/images/materials/weapon-ascension/mask-of-the-one-horned"
+    },
+    "materials/gi-114036": {
+      "file": "images/records/materials/gi-114036.png",
+      "source": "assets/images/materials/weapon-ascension/mask-of-the-kijin"
+    },
+    "materials/gi-114037": {
+      "file": "images/records/materials/gi-114037.webp",
+      "source": "assets/images/materials/weapon-ascension/copper-talisman-of-the-forest-dew"
+    },
+    "materials/gi-114038": {
+      "file": "images/records/materials/gi-114038.webp",
+      "source": "assets/images/materials/weapon-ascension/iron-talisman-of-the-forest-dew"
+    },
+    "materials/gi-114039": {
+      "file": "images/records/materials/gi-114039.webp",
+      "source": "assets/images/materials/weapon-ascension/silver-talisman-of-the-forest-dew"
+    },
+    "materials/gi-114040": {
+      "file": "images/records/materials/gi-114040.webp",
+      "source": "assets/images/materials/weapon-ascension/golden-talisman-of-the-forest-dew"
+    },
+    "materials/gi-114041": {
+      "file": "images/records/materials/gi-114041.webp",
+      "source": "assets/images/materials/weapon-ascension/oasis-garden-s-reminiscence"
+    },
+    "materials/gi-114042": {
+      "file": "images/records/materials/gi-114042.webp",
+      "source": "assets/images/materials/weapon-ascension/oasis-garden-s-kindness"
+    },
+    "materials/gi-114043": {
+      "file": "images/records/materials/gi-114043.webp",
+      "source": "assets/images/materials/weapon-ascension/oasis-garden-s-mourning"
+    },
+    "materials/gi-114044": {
+      "file": "images/records/materials/gi-114044.webp",
+      "source": "assets/images/materials/weapon-ascension/oasis-garden-s-truth"
+    },
+    "materials/gi-114045": {
+      "file": "images/records/materials/gi-114045.webp",
+      "source": "assets/images/materials/weapon-ascension/echo-of-scorching-might"
+    },
+    "materials/gi-114046": {
+      "file": "images/records/materials/gi-114046.webp",
+      "source": "assets/images/materials/weapon-ascension/remnant-glow-of-scorching-might"
+    },
+    "materials/gi-114047": {
+      "file": "images/records/materials/gi-114047.webp",
+      "source": "assets/images/materials/weapon-ascension/dream-of-scorching-might"
+    },
+    "materials/gi-114048": {
+      "file": "images/records/materials/gi-114048.webp",
+      "source": "assets/images/materials/weapon-ascension/olden-days-of-scorching-might"
+    },
+    "materials/gi-114049": {
+      "file": "images/records/materials/gi-114049.png",
+      "source": "assets/images/materials/weapon-ascension/fragment-of-an-ancient-chord"
+    },
+    "materials/gi-114050": {
+      "file": "images/records/materials/gi-114050.png",
+      "source": "assets/images/materials/weapon-ascension/chapter-of-an-ancient-chord"
+    },
+    "materials/gi-114051": {
+      "file": "images/records/materials/gi-114051.png",
+      "source": "assets/images/materials/weapon-ascension/movement-of-an-ancient-chord"
+    },
+    "materials/gi-114052": {
+      "file": "images/records/materials/gi-114052.png",
+      "source": "assets/images/materials/weapon-ascension/echo-of-an-ancient-chord"
+    },
+    "materials/gi-114053": {
+      "file": "images/records/materials/gi-114053.png",
+      "source": "assets/images/materials/weapon-ascension/dross-of-pure-sacred-dewdrop"
+    },
+    "materials/gi-114054": {
+      "file": "images/records/materials/gi-114054.png",
+      "source": "assets/images/materials/weapon-ascension/sublimation-of-pure-sacred-dewdrop"
+    },
+    "materials/gi-114055": {
+      "file": "images/records/materials/gi-114055.png",
+      "source": "assets/images/materials/weapon-ascension/spring-of-pure-sacred-dewdrop"
+    },
+    "materials/gi-114056": {
+      "file": "images/records/materials/gi-114056.png",
+      "source": "assets/images/materials/weapon-ascension/essence-of-pure-sacred-dewdrop"
+    },
+    "materials/gi-114057": {
+      "file": "images/records/materials/gi-114057.png",
+      "source": "assets/images/materials/weapon-ascension/broken-goblet-of-the-pristine-sea"
+    },
+    "materials/gi-114058": {
+      "file": "images/records/materials/gi-114058.png",
+      "source": "assets/images/materials/weapon-ascension/wine-goblet-of-the-pristine-sea"
+    },
+    "materials/gi-114059": {
+      "file": "images/records/materials/gi-114059.png",
+      "source": "assets/images/materials/weapon-ascension/silver-goblet-of-the-pristine-sea"
+    },
+    "materials/gi-114060": {
+      "file": "images/records/materials/gi-114060.png",
+      "source": "assets/images/materials/weapon-ascension/golden-goblet-of-the-pristine-sea"
+    },
+    "materials/nagadus-chunk": {
+      "file": "images/records/materials/nagadus-chunk.png",
+      "source": "assets/images/materials/character-ascension/nagadus-emerald-chunk"
+    },
+    "materials/nagadus-fragment": {
+      "file": "images/records/materials/nagadus-fragment.png",
+      "source": "assets/images/materials/character-ascension/nagadus-emerald-fragment"
+    },
+    "materials/nagadus-sliver": {
+      "file": "images/records/materials/nagadus-sliver.png",
+      "source": "assets/images/materials/character-ascension/nagadus-emerald-sliver"
+    },
+    "materials/prithiva-chunk": {
+      "file": "images/records/materials/prithiva-chunk.png",
+      "source": "assets/images/materials/character-ascension/prithiva-topaz-chunk"
+    },
+    "materials/prithiva-fragment": {
+      "file": "images/records/materials/prithiva-fragment.png",
+      "source": "assets/images/materials/character-ascension/prithiva-topaz-fragment"
+    },
+    "materials/prithiva-sliver": {
+      "file": "images/records/materials/prithiva-sliver.png",
+      "source": "assets/images/materials/character-ascension/prithiva-topaz-sliver"
+    },
+    "materials/sea-ganoderma": {
+      "file": "images/records/materials/sea-ganoderma.png",
+      "source": "assets/images/materials/local-specialties/sea-ganoderma"
+    },
+    "materials/shivada-chunk": {
+      "file": "images/records/materials/shivada-chunk.png",
+      "source": "assets/images/materials/character-ascension/shivada-jade-chunk"
+    },
+    "materials/shivada-fragment": {
+      "file": "images/records/materials/shivada-fragment.png",
+      "source": "assets/images/materials/character-ascension/shivada-jade-fragment"
+    },
+    "materials/shivada-sliver": {
+      "file": "images/records/materials/shivada-sliver.png",
+      "source": "assets/images/materials/character-ascension/shivada-jade-sliver"
+    },
+    "materials/vajrada-chunk": {
+      "file": "images/records/materials/vajrada-chunk.png",
+      "source": "assets/images/materials/character-ascension/vajrada-amethyst-chunk"
+    },
+    "materials/vajrada-fragment": {
+      "file": "images/records/materials/vajrada-fragment.png",
+      "source": "assets/images/materials/character-ascension/vajrada-amethyst-fragment"
+    },
+    "materials/vajrada-sliver": {
+      "file": "images/records/materials/vajrada-sliver.png",
+      "source": "assets/images/materials/character-ascension/vajrada-amethyst-sliver"
+    },
+    "materials/varunada-chunk": {
+      "file": "images/records/materials/varunada-chunk.png",
+      "source": "assets/images/materials/character-ascension/varunada-lazurite-chunk"
+    },
+    "materials/varunada-fragment": {
+      "file": "images/records/materials/varunada-fragment.png",
+      "source": "assets/images/materials/character-ascension/varunada-lazurite-fragment"
+    },
+    "materials/varunada-sliver": {
+      "file": "images/records/materials/varunada-sliver.png",
+      "source": "assets/images/materials/character-ascension/varunada-lazurite-sliver"
+    },
+    "materials/vayuda-chunk": {
+      "file": "images/records/materials/vayuda-chunk.png",
+      "source": "assets/images/materials/character-ascension/vayuda-turquoise-chunk"
+    },
+    "materials/vayuda-fragment": {
+      "file": "images/records/materials/vayuda-fragment.png",
+      "source": "assets/images/materials/character-ascension/vayuda-turquoise-fragment"
+    },
+    "materials/vayuda-sliver": {
+      "file": "images/records/materials/vayuda-sliver.png",
+      "source": "assets/images/materials/character-ascension/vayuda-turquoise-sliver"
+    },
+    "weapons/favonius-codex": {
+      "file": "images/records/weapons/favonius-codex.png",
+      "source": "assets/images/weapons/favonius-codex/icon"
+    },
+    "weapons/favonius-greatsword": {
+      "file": "images/records/weapons/favonius-greatsword.png",
+      "source": "assets/images/weapons/favonius-greatsword/icon"
+    },
+    "weapons/favonius-lance": {
+      "file": "images/records/weapons/favonius-lance.png",
+      "source": "assets/images/weapons/favonius-lance/icon"
+    },
+    "weapons/favonius-sword": {
+      "file": "images/records/weapons/favonius-sword.png",
+      "source": "assets/images/weapons/favonius-sword/icon"
+    },
+    "weapons/favonius-warbow": {
+      "file": "images/records/weapons/favonius-warbow.png",
+      "source": "assets/images/weapons/favonius-warbow/icon"
+    },
+    "weapons/freedom-sworn": {
+      "file": "images/records/weapons/freedom-sworn.png",
+      "source": "assets/images/weapons/freedom-sworn/icon"
+    },
+    "weapons/gi-11101": {
+      "file": "images/records/weapons/gi-11101.png",
+      "source": "assets/images/weapons/dull-blade/icon"
+    },
+    "weapons/gi-11201": {
+      "file": "images/records/weapons/gi-11201.png",
+      "source": "assets/images/weapons/silver-sword/icon"
+    },
+    "weapons/gi-11301": {
+      "file": "images/records/weapons/gi-11301.png",
+      "source": "assets/images/weapons/cool-steel/icon"
+    },
+    "weapons/gi-11302": {
+      "file": "images/records/weapons/gi-11302.png",
+      "source": "assets/images/weapons/harbinger-of-dawn/icon"
+    },
+    "weapons/gi-11303": {
+      "file": "images/records/weapons/gi-11303.png",
+      "source": "assets/images/weapons/traveler-s-handy-sword/icon"
+    },
+    "weapons/gi-11304": {
+      "file": "images/records/weapons/gi-11304.png",
+      "source": "assets/images/weapons/dark-iron-sword/icon"
+    },
+    "weapons/gi-11305": {
+      "file": "images/records/weapons/gi-11305.png",
+      "source": "assets/images/weapons/fillet-blade/icon"
+    },
+    "weapons/gi-11306": {
+      "file": "images/records/weapons/gi-11306.png",
+      "source": "assets/images/weapons/skyrider-sword/icon"
+    },
+    "weapons/gi-11402": {
+      "file": "images/records/weapons/gi-11402.png",
+      "source": "assets/images/weapons/the-flute/icon"
+    },
+    "weapons/gi-11404": {
+      "file": "images/records/weapons/gi-11404.png",
+      "source": "assets/images/weapons/royal-longsword/icon"
+    },
+    "weapons/gi-11405": {
+      "file": "images/records/weapons/gi-11405.png",
+      "source": "assets/images/weapons/lion-s-roar/icon"
+    },
+    "weapons/gi-11406": {
+      "file": "images/records/weapons/gi-11406.png",
+      "source": "assets/images/weapons/prototype-rancour/icon"
+    },
+    "weapons/gi-11407": {
+      "file": "images/records/weapons/gi-11407.png",
+      "source": "assets/images/weapons/iron-sting/icon"
+    },
+    "weapons/gi-11408": {
+      "file": "images/records/weapons/gi-11408.png",
+      "source": "assets/images/weapons/blackcliff-longsword/icon"
+    },
+    "weapons/gi-11409": {
+      "file": "images/records/weapons/gi-11409.png",
+      "source": "assets/images/weapons/the-black-sword/icon"
+    },
+    "weapons/gi-11410": {
+      "file": "images/records/weapons/gi-11410.png",
+      "source": "assets/images/weapons/the-alley-flash/icon"
+    },
+    "weapons/gi-11412": {
+      "file": "images/records/weapons/gi-11412.png",
+      "source": "assets/images/weapons/sword-of-descension/icon"
+    },
+    "weapons/gi-11413": {
+      "file": "images/records/weapons/gi-11413.png",
+      "source": "assets/images/weapons/festering-desire/icon"
+    },
+    "weapons/gi-11414": {
+      "file": "images/records/weapons/gi-11414.png",
+      "source": "assets/images/weapons/amenoma-kageuchi/icon"
+    },
+    "weapons/gi-11415": {
+      "file": "images/records/weapons/gi-11415.webp",
+      "source": "assets/images/weapons/cinnabar-spindle/icon"
+    },
+    "weapons/gi-11416": {
+      "file": "images/records/weapons/gi-11416.png",
+      "source": "assets/images/weapons/kagotsurube-isshin/icon"
+    },
+    "weapons/gi-11417": {
+      "file": "images/records/weapons/gi-11417.png",
+      "source": "assets/images/weapons/sapwood-blade/icon"
+    },
+    "weapons/gi-11418": {
+      "file": "images/records/weapons/gi-11418.png",
+      "source": "assets/images/weapons/xiphos-moonlight/icon"
+    },
+    "weapons/gi-11422": {
+      "file": "images/records/weapons/gi-11422.png",
+      "source": "assets/images/weapons/toukabou-shigure/icon"
+    },
+    "weapons/gi-11424": {
+      "file": "images/records/weapons/gi-11424.webp",
+      "source": "assets/images/weapons/wolf-fang/icon"
+    },
+    "weapons/gi-11425": {
+      "file": "images/records/weapons/gi-11425.webp",
+      "source": "assets/images/weapons/finale-of-the-deep/icon"
+    },
+    "weapons/gi-11426": {
+      "file": "images/records/weapons/gi-11426.webp",
+      "source": "assets/images/weapons/fleuve-cendre-ferryman/icon"
+    },
+    "weapons/gi-11427": {
+      "file": "images/records/weapons/gi-11427.png",
+      "source": "assets/images/weapons/the-dockhands-assistant/icon"
+    },
+    "weapons/gi-11428": {
+      "file": "images/records/weapons/gi-11428.png",
+      "source": "assets/images/weapons/sword-of-narzissenkreuz/icon"
+    },
+    "weapons/gi-11501": {
+      "file": "images/records/weapons/gi-11501.png",
+      "source": "assets/images/weapons/aquila-favonia/icon"
+    },
+    "weapons/gi-11502": {
+      "file": "images/records/weapons/gi-11502.png",
+      "source": "assets/images/weapons/skyward-blade/icon"
+    },
+    "weapons/gi-11504": {
+      "file": "images/records/weapons/gi-11504.png",
+      "source": "assets/images/weapons/summit-shaper/icon"
+    },
+    "weapons/gi-11505": {
+      "file": "images/records/weapons/gi-11505.png",
+      "source": "assets/images/weapons/primordial-jade-cutter/icon"
+    },
+    "weapons/gi-11509": {
+      "file": "images/records/weapons/gi-11509.png",
+      "source": "assets/images/weapons/mistsplitter-reforged/icon"
+    },
+    "weapons/gi-11510": {
+      "file": "images/records/weapons/gi-11510.webp",
+      "source": "assets/images/weapons/haran-geppaku-futsu/icon"
+    },
+    "weapons/gi-11511": {
+      "file": "images/records/weapons/gi-11511.png",
+      "source": "assets/images/weapons/key-of-khaj-nisut/icon"
+    },
+    "weapons/gi-11512": {
+      "file": "images/records/weapons/gi-11512.webp",
+      "source": "assets/images/weapons/light-of-foliar-incision/icon"
+    },
+    "weapons/gi-11513": {
+      "file": "images/records/weapons/gi-11513.png",
+      "source": "assets/images/weapons/splendor-of-tranquil-waters/icon"
+    },
+    "weapons/gi-11514": {
+      "file": "images/records/weapons/gi-11514.webp",
+      "source": "assets/images/weapons/uraku-misugiri/icon"
+    },
+    "weapons/gi-12101": {
+      "file": "images/records/weapons/gi-12101.png",
+      "source": "assets/images/weapons/waster-greatsword/icon"
+    },
+    "weapons/gi-12201": {
+      "file": "images/records/weapons/gi-12201.png",
+      "source": "assets/images/weapons/old-merc-s-pal/icon"
+    },
+    "weapons/gi-12301": {
+      "file": "images/records/weapons/gi-12301.png",
+      "source": "assets/images/weapons/ferrous-shadow/icon"
+    },
+    "weapons/gi-12302": {
+      "file": "images/records/weapons/gi-12302.png",
+      "source": "assets/images/weapons/bloodtainted-greatsword/icon"
+    },
+    "weapons/gi-12303": {
+      "file": "images/records/weapons/gi-12303.png",
+      "source": "assets/images/weapons/white-iron-greatsword/icon"
+    },
+    "weapons/gi-12305": {
+      "file": "images/records/weapons/gi-12305.png",
+      "source": "assets/images/weapons/debate-club/icon"
+    },
+    "weapons/gi-12306": {
+      "file": "images/records/weapons/gi-12306.png",
+      "source": "assets/images/weapons/skyrider-greatsword/icon"
+    },
+    "weapons/gi-12402": {
+      "file": "images/records/weapons/gi-12402.png",
+      "source": "assets/images/weapons/the-bell/icon"
+    },
+    "weapons/gi-12404": {
+      "file": "images/records/weapons/gi-12404.png",
+      "source": "assets/images/weapons/royal-greatsword/icon"
+    },
+    "weapons/gi-12405": {
+      "file": "images/records/weapons/gi-12405.png",
+      "source": "assets/images/weapons/rainslasher/icon"
+    },
+    "weapons/gi-12406": {
+      "file": "images/records/weapons/gi-12406.webp",
+      "source": "assets/images/weapons/prototype-archaic/icon"
+    },
+    "weapons/gi-12407": {
+      "file": "images/records/weapons/gi-12407.png",
+      "source": "assets/images/weapons/whiteblind/icon"
+    },
+    "weapons/gi-12408": {
+      "file": "images/records/weapons/gi-12408.png",
+      "source": "assets/images/weapons/blackcliff-slasher/icon"
+    },
+    "weapons/gi-12409": {
+      "file": "images/records/weapons/gi-12409.png",
+      "source": "assets/images/weapons/serpent-spine/icon"
+    },
+    "weapons/gi-12410": {
+      "file": "images/records/weapons/gi-12410.png",
+      "source": "assets/images/weapons/lithic-blade/icon"
+    },
+    "weapons/gi-12411": {
+      "file": "images/records/weapons/gi-12411.png",
+      "source": "assets/images/weapons/snow-tombed-starsilver/icon"
+    },
+    "weapons/gi-12412": {
+      "file": "images/records/weapons/gi-12412.png",
+      "source": "assets/images/weapons/luxurious-sea-lord/icon"
+    },
+    "weapons/gi-12414": {
+      "file": "images/records/weapons/gi-12414.png",
+      "source": "assets/images/weapons/katsuragikiri-nagamasa/icon"
+    },
+    "weapons/gi-12415": {
+      "file": "images/records/weapons/gi-12415.png",
+      "source": "assets/images/weapons/makhaira-aquamarine/icon"
+    },
+    "weapons/gi-12416": {
+      "file": "images/records/weapons/gi-12416.webp",
+      "source": "assets/images/weapons/akuoumaru/icon"
+    },
+    "weapons/gi-12417": {
+      "file": "images/records/weapons/gi-12417.png",
+      "source": "assets/images/weapons/forest-regalia/icon"
+    },
+    "weapons/gi-12418": {
+      "file": "images/records/weapons/gi-12418.webp",
+      "source": "assets/images/weapons/mailed-flower/icon"
+    },
+    "weapons/gi-12424": {
+      "file": "images/records/weapons/gi-12424.webp",
+      "source": "assets/images/weapons/talking-stick/icon"
+    },
+    "weapons/gi-12425": {
+      "file": "images/records/weapons/gi-12425.webp",
+      "source": "assets/images/weapons/tidal-shadow/icon"
+    },
+    "weapons/gi-12426": {
+      "file": "images/records/weapons/gi-12426.png",
+      "source": "assets/images/weapons/ultimate-overlord-s-mega-magic-sword/icon"
+    },
+    "weapons/gi-12427": {
+      "file": "images/records/weapons/gi-12427.png",
+      "source": "assets/images/weapons/portable-power-saw/icon"
+    },
+    "weapons/gi-12501": {
+      "file": "images/records/weapons/gi-12501.png",
+      "source": "assets/images/weapons/skyward-pride/icon"
+    },
+    "weapons/gi-12502": {
+      "file": "images/records/weapons/gi-12502.png",
+      "source": "assets/images/weapons/wolf-s-gravestone/icon"
+    },
+    "weapons/gi-12503": {
+      "file": "images/records/weapons/gi-12503.png",
+      "source": "assets/images/weapons/song-of-broken-pines/icon"
+    },
+    "weapons/gi-12504": {
+      "file": "images/records/weapons/gi-12504.png",
+      "source": "assets/images/weapons/the-unforged/icon"
+    },
+    "weapons/gi-12510": {
+      "file": "images/records/weapons/gi-12510.webp",
+      "source": "assets/images/weapons/redhorn-stonethresher/icon"
+    },
+    "weapons/gi-12511": {
+      "file": "images/records/weapons/gi-12511.webp",
+      "source": "assets/images/weapons/beacon-of-the-reed-sea/icon"
+    },
+    "weapons/gi-12512": {
+      "file": "images/records/weapons/gi-12512.png",
+      "source": "assets/images/weapons/verdict/icon"
+    },
+    "weapons/gi-13101": {
+      "file": "images/records/weapons/gi-13101.png",
+      "source": "assets/images/weapons/beginner-s-protector/icon"
+    },
+    "weapons/gi-13201": {
+      "file": "images/records/weapons/gi-13201.png",
+      "source": "assets/images/weapons/iron-point/icon"
+    },
+    "weapons/gi-13301": {
+      "file": "images/records/weapons/gi-13301.png",
+      "source": "assets/images/weapons/white-tassel/icon"
+    },
+    "weapons/gi-13302": {
+      "file": "images/records/weapons/gi-13302.png",
+      "source": "assets/images/weapons/halberd/icon"
+    },
+    "weapons/gi-13303": {
+      "file": "images/records/weapons/gi-13303.png",
+      "source": "assets/images/weapons/black-tassel/icon"
+    },
+    "weapons/gi-13401": {
+      "file": "images/records/weapons/gi-13401.png",
+      "source": "assets/images/weapons/dragon-s-bane/icon"
+    },
+    "weapons/gi-13402": {
+      "file": "images/records/weapons/gi-13402.png",
+      "source": "assets/images/weapons/prototype-starglitter/icon"
+    },
+    "weapons/gi-13403": {
+      "file": "images/records/weapons/gi-13403.png",
+      "source": "assets/images/weapons/crescent-pike/icon"
+    },
+    "weapons/gi-13404": {
+      "file": "images/records/weapons/gi-13404.png",
+      "source": "assets/images/weapons/blackcliff-pole/icon"
+    },
+    "weapons/gi-13405": {
+      "file": "images/records/weapons/gi-13405.png",
+      "source": "assets/images/weapons/deathmatch/icon"
+    },
+    "weapons/gi-13406": {
+      "file": "images/records/weapons/gi-13406.png",
+      "source": "assets/images/weapons/lithic-spear/icon"
+    },
+    "weapons/gi-13408": {
+      "file": "images/records/weapons/gi-13408.webp",
+      "source": "assets/images/weapons/royal-spear/icon"
+    },
+    "weapons/gi-13409": {
+      "file": "images/records/weapons/gi-13409.png",
+      "source": "assets/images/weapons/dragonspine-spear/icon"
+    },
+    "weapons/gi-13414": {
+      "file": "images/records/weapons/gi-13414.png",
+      "source": "assets/images/weapons/kitain-cross-spear/icon"
+    },
+    "weapons/gi-13415": {
+      "file": "images/records/weapons/gi-13415.png",
+      "source": "assets/images/weapons/the-catch/icon"
+    },
+    "weapons/gi-13416": {
+      "file": "images/records/weapons/gi-13416.webp",
+      "source": "assets/images/weapons/wavebreaker-s-fin/icon"
+    },
+    "weapons/gi-13417": {
+      "file": "images/records/weapons/gi-13417.png",
+      "source": "assets/images/weapons/moonpiercer/icon"
+    },
+    "weapons/gi-13419": {
+      "file": "images/records/weapons/gi-13419.png",
+      "source": "assets/images/weapons/missive-windspear/icon"
+    },
+    "weapons/gi-13424": {
+      "file": "images/records/weapons/gi-13424.webp",
+      "source": "assets/images/weapons/ballad-of-the-fjords/icon"
+    },
+    "weapons/gi-13425": {
+      "file": "images/records/weapons/gi-13425.webp",
+      "source": "assets/images/weapons/rightful-reward/icon"
+    },
+    "weapons/gi-13426": {
+      "file": "images/records/weapons/gi-13426.webp",
+      "source": "assets/images/weapons/dialogues-of-the-desert-sages/icon"
+    },
+    "weapons/gi-13427": {
+      "file": "images/records/weapons/gi-13427.png",
+      "source": "assets/images/weapons/prospectors-drill/icon"
+    },
+    "weapons/gi-13501": {
+      "file": "images/records/weapons/gi-13501.webp",
+      "source": "assets/images/weapons/staff-of-homa/icon"
+    },
+    "weapons/gi-13502": {
+      "file": "images/records/weapons/gi-13502.png",
+      "source": "assets/images/weapons/skyward-spine/icon"
+    },
+    "weapons/gi-13504": {
+      "file": "images/records/weapons/gi-13504.png",
+      "source": "assets/images/weapons/vortex-vanquisher/icon"
+    },
+    "weapons/gi-13505": {
+      "file": "images/records/weapons/gi-13505.png",
+      "source": "assets/images/weapons/primordial-jade-winged-spear/icon"
+    },
+    "weapons/gi-13507": {
+      "file": "images/records/weapons/gi-13507.webp",
+      "source": "assets/images/weapons/calamity-queller/icon"
+    },
+    "weapons/gi-13509": {
+      "file": "images/records/weapons/gi-13509.png",
+      "source": "assets/images/weapons/engulfing-lightning/icon"
+    },
+    "weapons/gi-13511": {
+      "file": "images/records/weapons/gi-13511.png",
+      "source": "assets/images/weapons/staff-of-the-scarlet-sands/icon"
+    },
+    "weapons/gi-13512": {
+      "file": "images/records/weapons/gi-13512.webp",
+      "source": "assets/images/weapons/crimson-moon-s-semblance/icon"
+    },
+    "weapons/gi-13513": {
+      "file": "images/records/weapons/gi-13513.webp",
+      "source": "assets/images/weapons/lumidouce-elegy/icon"
+    },
+    "weapons/gi-14101": {
+      "file": "images/records/weapons/gi-14101.png",
+      "source": "assets/images/weapons/apprentice-s-notes/icon"
+    },
+    "weapons/gi-14201": {
+      "file": "images/records/weapons/gi-14201.png",
+      "source": "assets/images/weapons/pocket-grimoire/icon"
+    },
+    "weapons/gi-14301": {
+      "file": "images/records/weapons/gi-14301.png",
+      "source": "assets/images/weapons/magic-guide/icon"
+    },
+    "weapons/gi-14302": {
+      "file": "images/records/weapons/gi-14302.png",
+      "source": "assets/images/weapons/thrilling-tales-of-dragon-slayers/icon"
+    },
+    "weapons/gi-14303": {
+      "file": "images/records/weapons/gi-14303.png",
+      "source": "assets/images/weapons/otherworldly-story/icon"
+    },
+    "weapons/gi-14304": {
+      "file": "images/records/weapons/gi-14304.png",
+      "source": "assets/images/weapons/emerald-orb/icon"
+    },
+    "weapons/gi-14305": {
+      "file": "images/records/weapons/gi-14305.png",
+      "source": "assets/images/weapons/twin-nephrite/icon"
+    },
+    "weapons/gi-14402": {
+      "file": "images/records/weapons/gi-14402.png",
+      "source": "assets/images/weapons/the-widsith/icon"
+    },
+    "weapons/gi-14404": {
+      "file": "images/records/weapons/gi-14404.png",
+      "source": "assets/images/weapons/royal-grimoire/icon"
+    },
+    "weapons/gi-14405": {
+      "file": "images/records/weapons/gi-14405.png",
+      "source": "assets/images/weapons/solar-pearl/icon"
+    },
+    "weapons/gi-14406": {
+      "file": "images/records/weapons/gi-14406.png",
+      "source": "assets/images/weapons/prototype-amber/icon"
+    },
+    "weapons/gi-14407": {
+      "file": "images/records/weapons/gi-14407.png",
+      "source": "assets/images/weapons/mappa-mare/icon"
+    },
+    "weapons/gi-14408": {
+      "file": "images/records/weapons/gi-14408.png",
+      "source": "assets/images/weapons/blackcliff-agate/icon"
+    },
+    "weapons/gi-14409": {
+      "file": "images/records/weapons/gi-14409.png",
+      "source": "assets/images/weapons/eye-of-perception/icon"
+    },
+    "weapons/gi-14410": {
+      "file": "images/records/weapons/gi-14410.png",
+      "source": "assets/images/weapons/wine-and-song/icon"
+    },
+    "weapons/gi-14412": {
+      "file": "images/records/weapons/gi-14412.png",
+      "source": "assets/images/weapons/frostbearer/icon"
+    },
+    "weapons/gi-14413": {
+      "file": "images/records/weapons/gi-14413.png",
+      "source": "assets/images/weapons/dodoco-tales/icon"
+    },
+    "weapons/gi-14414": {
+      "file": "images/records/weapons/gi-14414.png",
+      "source": "assets/images/weapons/hakushin-ring/icon"
+    },
+    "weapons/gi-14415": {
+      "file": "images/records/weapons/gi-14415.webp",
+      "source": "assets/images/weapons/oathsworn-eye/icon"
+    },
+    "weapons/gi-14416": {
+      "file": "images/records/weapons/gi-14416.png",
+      "source": "assets/images/weapons/wandering-evenstar/icon"
+    },
+    "weapons/gi-14417": {
+      "file": "images/records/weapons/gi-14417.png",
+      "source": "assets/images/weapons/fruit-of-fulfillment/icon"
+    },
+    "weapons/gi-14424": {
+      "file": "images/records/weapons/gi-14424.webp",
+      "source": "assets/images/weapons/sacrificial-jade/icon"
+    },
+    "weapons/gi-14425": {
+      "file": "images/records/weapons/gi-14425.webp",
+      "source": "assets/images/weapons/flowing-purity/icon"
+    },
+    "weapons/gi-14426": {
+      "file": "images/records/weapons/gi-14426.png",
+      "source": "assets/images/weapons/ballad-of-the-boundless-blue/icon"
+    },
+    "weapons/gi-14501": {
+      "file": "images/records/weapons/gi-14501.png",
+      "source": "assets/images/weapons/skyward-atlas/icon"
+    },
+    "weapons/gi-14502": {
+      "file": "images/records/weapons/gi-14502.png",
+      "source": "assets/images/weapons/lost-prayer-to-the-sacred-winds/icon"
+    },
+    "weapons/gi-14504": {
+      "file": "images/records/weapons/gi-14504.png",
+      "source": "assets/images/weapons/memory-of-dust/icon"
+    },
+    "weapons/gi-14505": {
+      "file": "images/records/weapons/gi-14505.webp",
+      "source": "assets/images/weapons/jadefall-s-splendor/icon"
+    },
+    "weapons/gi-14506": {
+      "file": "images/records/weapons/gi-14506.png",
+      "source": "assets/images/weapons/everlasting-moonglow/icon"
+    },
+    "weapons/gi-14509": {
+      "file": "images/records/weapons/gi-14509.webp",
+      "source": "assets/images/weapons/kagura-s-verity/icon"
+    },
+    "weapons/gi-14511": {
+      "file": "images/records/weapons/gi-14511.png",
+      "source": "assets/images/weapons/a-thousand-floating-dreams/icon"
+    },
+    "weapons/gi-14512": {
+      "file": "images/records/weapons/gi-14512.webp",
+      "source": "assets/images/weapons/tulaytullah-s-remembrance/icon"
+    },
+    "weapons/gi-14513": {
+      "file": "images/records/weapons/gi-14513.png",
+      "source": "assets/images/weapons/cashflow-supervision/icon"
+    },
+    "weapons/gi-14515": {
+      "file": "images/records/weapons/gi-14515.webp",
+      "source": "assets/images/weapons/crane-s-echoing-call/icon"
+    },
+    "weapons/gi-15101": {
+      "file": "images/records/weapons/gi-15101.png",
+      "source": "assets/images/weapons/hunter-s-bow/icon"
+    },
+    "weapons/gi-15201": {
+      "file": "images/records/weapons/gi-15201.png",
+      "source": "assets/images/weapons/seasoned-hunter-s-bow/icon"
+    },
+    "weapons/gi-15301": {
+      "file": "images/records/weapons/gi-15301.png",
+      "source": "assets/images/weapons/raven-bow/icon"
+    },
+    "weapons/gi-15302": {
+      "file": "images/records/weapons/gi-15302.png",
+      "source": "assets/images/weapons/sharpshooter-s-oath/icon"
+    },
+    "weapons/gi-15303": {
+      "file": "images/records/weapons/gi-15303.png",
+      "source": "assets/images/weapons/recurve-bow/icon"
+    },
+    "weapons/gi-15304": {
+      "file": "images/records/weapons/gi-15304.png",
+      "source": "assets/images/weapons/slingshot/icon"
+    },
+    "weapons/gi-15305": {
+      "file": "images/records/weapons/gi-15305.png",
+      "source": "assets/images/weapons/messenger/icon"
+    },
+    "weapons/gi-15402": {
+      "file": "images/records/weapons/gi-15402.png",
+      "source": "assets/images/weapons/the-stringless/icon"
+    },
+    "weapons/gi-15404": {
+      "file": "images/records/weapons/gi-15404.png",
+      "source": "assets/images/weapons/royal-bow/icon"
+    },
+    "weapons/gi-15405": {
+      "file": "images/records/weapons/gi-15405.png",
+      "source": "assets/images/weapons/rust/icon"
+    },
+    "weapons/gi-15406": {
+      "file": "images/records/weapons/gi-15406.png",
+      "source": "assets/images/weapons/prototype-crescent/icon"
+    },
+    "weapons/gi-15407": {
+      "file": "images/records/weapons/gi-15407.png",
+      "source": "assets/images/weapons/compound-bow/icon"
+    },
+    "weapons/gi-15408": {
+      "file": "images/records/weapons/gi-15408.png",
+      "source": "assets/images/weapons/blackcliff-warbow/icon"
+    },
+    "weapons/gi-15409": {
+      "file": "images/records/weapons/gi-15409.png",
+      "source": "assets/images/weapons/the-viridescent-hunt/icon"
+    },
+    "weapons/gi-15410": {
+      "file": "images/records/weapons/gi-15410.png",
+      "source": "assets/images/weapons/alley-hunter/icon"
+    },
+    "weapons/gi-15411": {
+      "file": "images/records/weapons/gi-15411.png",
+      "source": "assets/images/weapons/fading-twilight/icon"
+    },
+    "weapons/gi-15412": {
+      "file": "images/records/weapons/gi-15412.png",
+      "source": "assets/images/weapons/mitternachts-waltz/icon"
+    },
+    "weapons/gi-15413": {
+      "file": "images/records/weapons/gi-15413.png",
+      "source": "assets/images/weapons/windblume-ode/icon"
+    },
+    "weapons/gi-15414": {
+      "file": "images/records/weapons/gi-15414.png",
+      "source": "assets/images/weapons/hamayumi/icon"
+    },
+    "weapons/gi-15415": {
+      "file": "images/records/weapons/gi-15415.png",
+      "source": "assets/images/weapons/predator/icon"
+    },
+    "weapons/gi-15416": {
+      "file": "images/records/weapons/gi-15416.webp",
+      "source": "assets/images/weapons/mouun-s-moon/icon"
+    },
+    "weapons/gi-15417": {
+      "file": "images/records/weapons/gi-15417.png",
+      "source": "assets/images/weapons/king-s-squire/icon"
+    },
+    "weapons/gi-15418": {
+      "file": "images/records/weapons/gi-15418.png",
+      "source": "assets/images/weapons/end-of-the-line/icon"
+    },
+    "weapons/gi-15419": {
+      "file": "images/records/weapons/gi-15419.png",
+      "source": "assets/images/weapons/ibis-piercer/icon"
+    },
+    "weapons/gi-15424": {
+      "file": "images/records/weapons/gi-15424.webp",
+      "source": "assets/images/weapons/scion-of-the-blazing-sun/icon"
+    },
+    "weapons/gi-15425": {
+      "file": "images/records/weapons/gi-15425.webp",
+      "source": "assets/images/weapons/song-of-stillness/icon"
+    },
+    "weapons/gi-15427": {
+      "file": "images/records/weapons/gi-15427.png",
+      "source": "assets/images/weapons/range-gauge/icon"
+    },
+    "weapons/gi-15501": {
+      "file": "images/records/weapons/gi-15501.png",
+      "source": "assets/images/weapons/skyward-harp/icon"
+    },
+    "weapons/gi-15502": {
+      "file": "images/records/weapons/gi-15502.png",
+      "source": "assets/images/weapons/amos-bow/icon"
+    },
+    "weapons/gi-15503": {
+      "file": "images/records/weapons/gi-15503.png",
+      "source": "assets/images/weapons/elegy-for-the-end/icon"
+    },
+    "weapons/gi-15507": {
+      "file": "images/records/weapons/gi-15507.webp",
+      "source": "assets/images/weapons/polar-star/icon"
+    },
+    "weapons/gi-15508": {
+      "file": "images/records/weapons/gi-15508.webp",
+      "source": "assets/images/weapons/aqua-simulacra/icon"
+    },
+    "weapons/gi-15509": {
+      "file": "images/records/weapons/gi-15509.png",
+      "source": "assets/images/weapons/thundering-pulse/icon"
+    },
+    "weapons/gi-15511": {
+      "file": "images/records/weapons/gi-15511.webp",
+      "source": "assets/images/weapons/hunters-path/icon"
+    },
+    "weapons/gi-15512": {
+      "file": "images/records/weapons/gi-15512.webp",
+      "source": "assets/images/weapons/the-first-great-magic/icon"
+    },
+    "weapons/sacrificial-bow": {
+      "file": "images/records/weapons/sacrificial-bow.png",
+      "source": "assets/images/weapons/sacrificial-bow/icon"
+    },
+    "weapons/sacrificial-fragments": {
+      "file": "images/records/weapons/sacrificial-fragments.png",
+      "source": "assets/images/weapons/sacrificial-fragments/icon"
+    },
+    "weapons/sacrificial-greatsword": {
+      "file": "images/records/weapons/sacrificial-greatsword.png",
+      "source": "assets/images/weapons/sacrificial-greatsword/icon"
+    },
+    "weapons/sacrificial-sword": {
+      "file": "images/records/weapons/sacrificial-sword.png",
+      "source": "assets/images/weapons/sacrificial-sword/icon"
+    },
+    "world/inazuma": {
+      "file": "images/records/world/inazuma.webp",
+      "source": "assets/images/nations/inazuma/icon"
+    },
+    "world/mondstadt": {
+      "file": "images/records/world/mondstadt.png",
+      "source": "assets/images/nations/mondstadt/icon"
+    }
+  }
+}

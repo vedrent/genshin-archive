@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная — Genshin Archive</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/compass.css">
+  <script src="prototype.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="masthead">
+    <a class="brand" href="index.html">
+      <img src="assets/mark.svg" width="36" height="36" alt="">
+      <span>Genshin Archive</span>
+    </a>
+    <div class="header-content">
+      <div class="global-search" role="search" aria-label="Глобальный поиск">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="search" aria-label="Поиск по архиву, недоступен в макете" placeholder="Поиск по всему архиву" disabled>
+      </div>
+      <span class="prototype-label">Макет КР5</span>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="sidebar">Разделы</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav aria-label="Навигация по архиву">
+        <a class="nav-link" href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3zm6 10v-6h6v6"/></svg> Главная</a>
+        <p class="nav-title">Архив</p>
+        <a class="nav-link" href="#characters"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg> Персонажи</a>
+        <a class="nav-link" href="#weapons"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 17.5 3 3m-1-5 4 4m-7-3L3 6V3h3l10 10M13 19l6-6"/></svg> Оружие</a>
+        <a class="nav-link" href="#materials"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg> Материалы</a>
+        <a class="nav-link" href="#artifacts"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l4 6-10 11L2 10zm-4 6h20m-14 0 4 11 4-11M8 10l2-6m6 6-2-6"/></svg> Артефакты</a>
+        <a class="nav-link" href="#books"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14M3 18V5a1 1 0 0 1 1-1h2a6 6 0 0 1 6 6 6 6 0 0 1 6-6h2a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-3a5 5 0 0 0-5 2 5 5 0 0 0-5-2H4a1 1 0 0 1-1-1Z"/></svg> Книги</a>
+        <a class="nav-link" href="#quests"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6m-6 4h6m-6 4h4"/></svg> Сюжет</a>
+        <a class="nav-link" href="#world"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6-12v15"/></svg> Мир</a>
+      </nav>
+    </aside>
+    <div class="workspace">
+      <main class="content" id="main">
+        <section class="hero atlas" aria-labelledby="archive-title">
+          <div class="hero-copy">
+            <p class="kicker">Справочник по Genshin Impact</p>
+            <h1 id="archive-title">Архив Тейвата</h1>
+            <p>Персонажи, игровые механики и история мира в одном архиве. Единый поиск по названиям и содержимому записей.</p>
+            <a class="button" href="#catalog">К разделам <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="dial">
+              <span class="dial-ring"></span>
+              <span class="dial-star"></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="catalog" aria-labelledby="catalog-title">
+          <h2 id="catalog-title">Разделы архива</h2>
+          <div class="catalog">
+            <article class="category" id="characters">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg></span>
+              <h3>Персонажи</h3>
+              <p>Способности, характеристики и истории.</p>
+            </article>
+            <article class="category" id="weapons">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 17.5 3 3m-1-5 4 4m-7-3L3 6V3h3l10 10M13 19l6-6"/></svg></span>
+              <h3>Оружие</h3>
+              <p>Типы, свойства и происхождение.</p>
+            </article>
+            <article class="category" id="materials">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg></span>
+              <h3>Материалы</h3>
+              <p>Способы получения и применение.</p>
+            </article>
+            <article class="category" id="artifacts">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l4 6-10 11L2 10zm-4 6h20m-14 0 4 11 4-11M8 10l2-6m6 6-2-6"/></svg></span>
+              <h3>Артефакты</h3>
+              <p>Наборы, бонусы и история.</p>
+            </article>
+            <article class="category" id="books">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14M3 18V5a1 1 0 0 1 1-1h2a6 6 0 0 1 6 6 6 6 0 0 1 6-6h2a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-3a5 5 0 0 0-5 2 5 5 0 0 0-5-2H4a1 1 0 0 1-1-1Z"/></svg></span>
+              <h3>Книги</h3>
+              <p>Тома и краткие пересказы.</p>
+            </article>
+            <article class="category" id="quests">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6m-6 4h6m-6 4h4"/></svg></span>
+              <h3>Сюжет</h3>
+              <p>Задания и ключевые события.</p>
+            </article>
+            <article class="category" id="world">
+              <span class="tile-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6-12v15"/></svg></span>
+              <h3>Мир</h3>
+              <p>Регионы и организации Тейвата.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="example-title">
+          <h2 id="example-title">Пример записи</h2>
+          <a class="featured" href="character.html">
+            <span class="featured-mark" aria-hidden="true">✦</span>
+            <span class="featured-copy">
+              <strong>Каэдэхара Кадзуха</strong>
+              <span>Анемо · Одноручное оружие · Инадзума</span>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </section>
+      </main>
+      <footer class="footer">
+        <span>Genshin Archive · Учебный проект</span>
+        <span>Павел Петров · РТУ МИРЭА</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
